@@ -1,6 +1,4 @@
-function goPage(){
-  window.location.href="Questions.html";
-}
+
 
 
 const questions = {
@@ -24,32 +22,52 @@ singer:[{
 }]
 
 };
-const startButtons = document.querySelectorAll(".start-btn");
-startButtons.forEach(button => button.addEventListener("click", startQuiz));
+
+document.addEventListener("DOMContentLoaded",()=>{
+  const startButtons = document.querySelectorAll(".start-btn");
+startButtons.forEach(button =>{
+  button.addEventListener("click",function(){
+    const category=this.getAttribute('data-category');
+    window.location.href=`Questions.html?type=${category}`;
+  });
+});
+
+});
+
+document.addEventListener("DOMContentLoaded",()=>{
+const url=new URLSearchParams(window.location.search);
+ const myparm=  url.get('type');
+  console.log(questions[myparm])
+})
+
+
 
 const questionImage = document.getElementById("image");
 const answerOptions = document.querySelectorAll(".answer-btn");
 
 let currentQuestionIndex = 0;
 let score = 0;
+let currentCategory=0;
+
 let urlparam= new URLSearchParams(window.location.href);
 let myparam = urlparam.get('type');
-console.log(questions[myparam])
-
-function startQuiz(catagory) {
 
 
-  console.log(questions[catagory]);
+
+
+function startQuiz(category) {
+
+ currentCategory=category;
   currentQuestionIndex = 0;
   score = 0;
 
 
- showQuestion(catagory);
+
 }
 
-function showQuestion(catagory) {
-  const currentQuestion = questions[currentCatagory];
-  questionImage.src = currentQuestion.image;
+function showQuestion() {
+  const currentQuestion = questions[currentCategory];
+  questionImage[currentCategory].src = currentQuestion.image;
 
   // Assuming you have answer buttons with class "answer-btn"
   answerOptions.forEach((btn, index) => {
