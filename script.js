@@ -59,22 +59,20 @@ function startQuiz(category) {
 
 function showQuestion() {
 
+let questionImage=document.getElementById("image");
+let answers=document.querySelectorAll(".button");   
+let currentQuestion=questions[currentCategory][currentQuestionIndex];
 
-currentQuestionIndex.questions.answer.forEach(ans=>{
-
-  const button = document.createElement("button");
-
-})
+if (currentQuestion && questionImage) {
   
+questionImage.src=currentQuestion.image;
+  answers.forEach((btn,index)=>{
 
+btn.textContent=currentQuestion.options[index];
+  })
+}
  
 }
 
-function answerCheck(btn){
-
-if (btn.correct[]==) {
-  
-}
 
 
-}
