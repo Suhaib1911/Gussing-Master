@@ -9,9 +9,9 @@ const questions = {
       options: ["Lionel Messi", "Ronaldo", "Ronaldinho", "David Silva"],
     },
     {
-      image: "images/football/Lionel Messi.jpg",
+      image: "images/football/sergio ramos.jpeg",
       correct: "Lionel Messi",
-      options: ["Lionel Messi", "Ronaldo", "Ronaldinho", "David Silva"],
+      options: ["Franz Beckenbauer", "Sergio Ramos", "Neymar Jr", "David Silva"],
     },
   ],
 
@@ -19,58 +19,62 @@ singer:[{
   image:"images/singer/tylor.jpeg",
   correct:"Tylor Swift",
   options:["50Cent","Tylor Swift","balck Pink","Sana Barznji"]
+}],
+actor:[{
+  image:"images/actors/Natalie Dormer .jpeg",
+  options:["Natalie Dormer","Anne Hathaway","Natalie Safin","Saoirse Ronan"],
+  correct:""
 }]
 
 };
 
-document.addEventListener("DOMContentLoaded",()=>{
+document.addEventListener("DOMContentLoaded", () => {
+  // Handle category selection buttons
   const startButtons = document.querySelectorAll(".start-btn");
-startButtons.forEach(button =>{
-  button.addEventListener("click",function(){
-    const category=this.getAttribute('data-category');
-    window.location.href=`Questions.html?type=${category}`;
+  startButtons.forEach(button => {
+    button.addEventListener("click", function () {
+      const category = this.getAttribute('data-category');
+      window.location.href = `Questions.html?type=${category}`;
+    });
   });
+
+  // Parse URL parameters to determine the category and start the quiz
+  const urlParams = new URLSearchParams(window.location.search);
+  const category = urlParams.get('type');
+  if (category) {
+    startQuiz(category);
+  }
 });
-
-});
-
-document.addEventListener("DOMContentLoaded",()=>{
-const url=new URLSearchParams(window.location.search);
- const myparm=  url.get('type');
-  console.log(questions[myparm])
-})
-
-
-
-const questionImage = document.getElementById("image");
-const answerOptions = document.querySelectorAll(".answer-btn");
 
 let currentQuestionIndex = 0;
 let score = 0;
-let currentCategory=0;
-
-let urlparam= new URLSearchParams(window.location.href);
-let myparam = urlparam.get('type');
-
-
-
+let currentCategory = null;
 
 function startQuiz(category) {
-
- currentCategory=category;
+  currentCategory = category;
   currentQuestionIndex = 0;
   score = 0;
-
-
-
+  showQuestion();
 }
 
 function showQuestion() {
-  const currentQuestion = questions[currentCategory];
-  questionImage[currentCategory].src = currentQuestion.image;
 
-  // Assuming you have answer buttons with class "answer-btn"
-  answerOptions.forEach((btn, index) => {
-    btn.textContent = currentQuestion.options[index];
-  });
+
+currentQuestionIndex.questions.answer.forEach(ans=>{
+
+  const button = document.createElement("button");
+
+})
+  
+
+ 
+}
+
+function answerCheck(btn){
+
+if (btn.correct[]==) {
+  
+}
+
+
 }

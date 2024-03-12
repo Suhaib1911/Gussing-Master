@@ -1,5 +1,14 @@
 
 
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap');
+
+
+*
+{
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 500;
+}
+
 body{
 
    background-color:  hsla(267, 100%, 4%, 0.995);
@@ -55,7 +64,8 @@ padding:25px 20px;
 min-width: 159px;
 border-radius: 20px;
 text-align: left ;
-font-size: 26px;
+font-size: 22px;
+
 border: 7px solid #00dbde ;
 
 
