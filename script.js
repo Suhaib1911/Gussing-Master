@@ -10,8 +10,8 @@ const questions = {
     },
     {
       image: "images/football/sergio ramos.jpeg",
-      correct: "Lionel Messi",
       options: ["Franz Beckenbauer", "Sergio Ramos", "Neymar Jr", "David Silva"],
+          correct: "Sergio Ramos",
     },
   ],
 
@@ -23,7 +23,7 @@ singer:[{
 actor:[{
   image:"images/actors/Natalie Dormer .jpeg",
   options:["Natalie Dormer","Anne Hathaway","Natalie Safin","Saoirse Ronan"],
-  correct:""
+  correct:"Natalie Dormer"
 }]
 
 };
@@ -64,15 +64,36 @@ let answers=document.querySelectorAll(".button");
 let currentQuestion=questions[currentCategory][currentQuestionIndex];
 
 if (currentQuestion && questionImage) {
-  
+    console.log(questions[currentCategory][currentQuestionIndex].correct)
 questionImage.src=currentQuestion.image;
   answers.forEach((btn,index)=>{
-
 btn.textContent=currentQuestion.options[index];
+    btn.addEventListener('click',()=> {handleAnswer(currentQuestion.options[index]);{
+    }
+    })
+
   })
 }
  
 }
 
+function handleAnswer(selectedOption) {
+if (selectedOption === questions[currentCategory][currentQuestionIndex].correct) {
+
+    score++; // Increment score
+    currentQuestionIndex++; // Move to the next question
+
+    if (currentQuestionIndex < questions[currentCategory].length) {
+      // If there are more questions, show the next one
+      showQuestion();
+    } else {
+      // If there are no more questions, show final score or end the quiz
+      alert(`Quiz finished! Your score: ${score}`);
+      // Reset or provide options to restart or go back to category selection
+    }
+  } else {
+
+  }
+}
 
 
