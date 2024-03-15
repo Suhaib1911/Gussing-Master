@@ -86,17 +86,13 @@ btn.textContent=currentQuestion.options[index];
 }
  
 }
-function handleAnswer(selectedOption,selectBtn) {
 
-  const answerOption=document.querySelectorAll(".answer-btn")
-answerOption.forEach( btn =>{ 
- btn.disabled=true;})
-
-
+function handleAnswer(selectedOption) {
 if (selectedOption === questions[currentCategory][currentQuestionIndex].correct) {
-    score++;
-     currentQuestionIndex++; 
-    selectBtn.style.backgroundColor="green";
+
+    score++; // Increment score
+    currentQuestionIndex++; // Move to the next question
+
     if (currentQuestionIndex < questions[currentCategory].length) {
       showQuestion();
     } else {
@@ -110,7 +106,7 @@ else{
 }
 answerOption.forEach( btn =>{ 
  btn.disabled=false;
-asdd
+ab
 })
 
 }
