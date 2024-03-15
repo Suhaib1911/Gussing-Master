@@ -38,7 +38,6 @@ actor:[{
 };
 
 document.addEventListener("DOMContentLoaded", () => {
-  // Handle category selection buttons
   const startButtons = document.querySelectorAll(".start-btn");
   startButtons.forEach(button => {
     button.addEventListener("click", function () {
@@ -47,7 +46,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // Parse URL parameters to determine the category and start the quiz
   const urlParams = new URLSearchParams(window.location.search);
   const category = urlParams.get('type');
   if (category) {
@@ -58,8 +56,11 @@ document.addEventListener("DOMContentLoaded", () => {
 let currentQuestionIndex = 0;
 let score = 0;
 let currentCategory = null;
+const nextButton =document.getElementById(".next-btn");
+
 
 function startQuiz(category) {
+
   currentCategory = category;
   currentQuestionIndex = 0;
   score = 0;
@@ -67,46 +68,53 @@ function startQuiz(category) {
 }
 
 function showQuestion() {
+  let questionImage = document.getElementById("image");
+  let answerContainer = document.getElementById("answers"); // Assuming this is your container's ID
+  answerContainer.innerHTML = ''; 
+  
+  let currentQuestion = questions[currentCategory][currentQuestionIndex];
+  if (currentQuestion && questionImage) {
+    questionImage.src = currentQuestion.image;
 
-let questionImage=document.getElementById("image");
-let answers=document.querySelectorAll(".button");   
-let currentQuestion=questions[currentCategory][currentQuestionIndex];
+    currentQuestion.options.forEach(option => {
+      const button = document.createElement("button");
+      button.innerText = option;
+      button.classList.add("button");
+      button.addEventListener('click', () => handleAnswer(option, button));
+      answerContainer.appendChild(button);
+    });
+  }
+}
 
-if (currentQuestion && questionImage) {
-    console.log(questions[currentCategory][currentQuestionIndex].correct);
-   console.log( questions[currentCategory].length);
-questionImage.src=currentQuestion.image;
-  answers.forEach((btn,index)=>{
-btn.textContent=currentQuestion.options[index];
-    btn.addEventListener('click',()=> {handleAnswer(currentQuestion.options[index],btn);{
-    }
-    })
 
+function handleAnswer(selectedOption,selectBtn) {
+  const answerOption= document.querySelectorAll(".answer-btn");
+  answerOption.forEach(btn=>{
+    btn.disabled=true;
   })
-}
- 
-}
-
-function handleAnswer(selectedOption) {
 if (selectedOption === questions[currentCategory][currentQuestionIndex].correct) {
 
-    score++; // Increment score
-    currentQuestionIndex++; // Move to the next question
+    score++; 
+    currentQuestionIndex++;
 
     if (currentQuestionIndex < questions[currentCategory].length) {
       showQuestion();
     } else {
-        // alert(`Quiz finished! Your score: ${score}`)
         window.location.href="Home.html";
     }
   } 
 else{
 
  selectBtn.style.backgroundColor="red";
+ resetAnswerButtons(answerOption);
 }
-answerOption.forEach( btn =>{ 
- btn.disabled=false;
-ab
-})
+}
 
+
+
+function resetAnswerButtons(buttons) {
+  buttons.forEach(btn => {
+    btn.disabled = false; 
+    btn.style.backgroundColor = ""; 
+  });
 }
