@@ -15,11 +15,20 @@ const questions = {
     },
   ],
 
+
 singer:[{
   image:"images/singer/tylor.jpeg",
   correct:"Tylor Swift",
   options:["50Cent","Tylor Swift","balck Pink","Sana Barznji"]
-}],
+}, 
+{
+  image:"images/singer/lana del rey.jpeg",
+  correct:"Lana Del Rey",
+  options:["Lana Del Rey","Tylor Swift","Elvis Presley","Amy Winehous"]
+},
+],
+
+
 actor:[{
   image:"images/actors/Natalie Dormer .jpeg",
   options:["Natalie Dormer","Anne Hathaway","Natalie Safin","Saoirse Ronan"],
@@ -64,11 +73,12 @@ let answers=document.querySelectorAll(".button");
 let currentQuestion=questions[currentCategory][currentQuestionIndex];
 
 if (currentQuestion && questionImage) {
-    console.log(questions[currentCategory][currentQuestionIndex].correct)
+    console.log(questions[currentCategory][currentQuestionIndex].correct);
+   console.log( questions[currentCategory].length);
 questionImage.src=currentQuestion.image;
   answers.forEach((btn,index)=>{
 btn.textContent=currentQuestion.options[index];
-    btn.addEventListener('click',()=> {handleAnswer(currentQuestion.options[index]);{
+    btn.addEventListener('click',()=> {handleAnswer(currentQuestion.options[index],btn);{
     }
     })
 
@@ -76,24 +86,31 @@ btn.textContent=currentQuestion.options[index];
 }
  
 }
+function handleAnswer(selectedOption,selectBtn) {
 
-function handleAnswer(selectedOption) {
+  const answerOption=document.querySelectorAll(".answer-btn")
+answerOption.forEach( btn =>{ 
+ btn.disabled=true;})
+
+
 if (selectedOption === questions[currentCategory][currentQuestionIndex].correct) {
-
-    score++; // Increment score
-    currentQuestionIndex++; // Move to the next question
-
+    score++;
+     currentQuestionIndex++; 
+    selectBtn.style.backgroundColor="green";
     if (currentQuestionIndex < questions[currentCategory].length) {
-      // If there are more questions, show the next one
       showQuestion();
     } else {
-      // If there are no more questions, show final score or end the quiz
-      alert(`Quiz finished! Your score: ${score}`);
-      // Reset or provide options to restart or go back to category selection
+        // alert(`Quiz finished! Your score: ${score}`)
+        window.location.href="Home.html";
     }
-  } else {
+  } 
+else{
 
-  }
+ selectBtn.style.backgroundColor="red";
 }
+answerOption.forEach( btn =>{ 
+ btn.disabled=false;
 
+})
 
+}
