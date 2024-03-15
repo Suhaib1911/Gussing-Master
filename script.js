@@ -68,7 +68,7 @@ if (currentQuestion && questionImage) {
 questionImage.src=currentQuestion.image;
   answers.forEach((btn,index)=>{
 btn.textContent=currentQuestion.options[index];
-    btn.addEventListener('click',()=> {handleAnswer(currentQuestion.options[index]);{
+    btn.addEventListener('click',()=> {handleAnswer(currentQuestion.options[index],btn);{
     }
     })
 
@@ -77,12 +77,16 @@ btn.textContent=currentQuestion.options[index];
  
 }
 
-function handleAnswer(selectedOption) {
+function handleAnswer(selectedOption,selectBtn) {
+  const answerOption=document.querySelectorAll(".answeer-btn");
+  answerOption.forEach(btn=>{
+    btn.disabled=true;
+  })
 if (selectedOption === questions[currentCategory][currentQuestionIndex].correct) {
 
     score++; // Increment score
     currentQuestionIndex++; // Move to the next question
-
+selectBtn.style.backgroundColor="green";
     if (currentQuestionIndex < questions[currentCategory].length) {
       // If there are more questions, show the next one
       showQuestion();
@@ -93,6 +97,7 @@ if (selectedOption === questions[currentCategory][currentQuestionIndex].correct)
     }
   } else {
 
+selectBtn.style.backgroundColor="red";
   }
 }
 
