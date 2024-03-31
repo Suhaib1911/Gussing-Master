@@ -55,58 +55,46 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 });
 
+
+
+
+
+const imageContainer=document.getElementById('image-rec');
+const answerContainer=document.getElementById('answer-btn');
+
 let currentQuestionIndex = 0;
 let score = 0;
 let currentCategory = null;
+
+
+
+let shuffleQuestions;
 
 function startQuiz(category) {
   currentCategory = category;
   currentQuestionIndex = 0;
   score = 0;
-  showQuestion();
+   shuffleQuestions=questions[category].sort(()=> Math.random() - .5)
+  nextQuestions();
 }
 
-function showQuestion() {
 
-let questionImage=document.getElementById("image");
-let answers=document.querySelectorAll(".button");   
-let currentQuestion=questions[currentCategory][currentQuestionIndex];
 
-if (currentQuestion && questionImage) {
-    console.log(questions[currentCategory][currentQuestionIndex].correct);
-   console.log( questions[currentCategory].length);
-questionImage.src=currentQuestion.image;
-  answers.forEach((btn,index)=>{
-btn.textContent=currentQuestion.options[index];
-    btn.addEventListener('click',()=> {handleAnswer(currentQuestion.options[index],btn);{
-    }
-    })
 
-  })
+function nextQuestions(){
+showQuestion(shuffleQuestions[currentCategory])
 }
- 
-}
+function showQuestion(question) {
+  
+  imageContainer.src=questions.image;
 
-function handleAnswer(selectedOption) {
-if (selectedOption === questions[currentCategory][currentQuestionIndex].correct) {
-
-    score++; // Increment score
-    currentQuestionIndex++; // Move to the next question
-
-    if (currentQuestionIndex < questions[currentCategory].length) {
-      showQuestion();
-    } else {
-        // alert(`Quiz finished! Your score: ${score}`)
-        window.location.href="Home.html";
-    }
-  } 
-else{
-
- selectBtn.style.backgroundColor="red";
-}
-answerOption.forEach( btn =>{ 
- btn.disabled=false;
-ab
-})
+ answerContainer.innerHTML = ''; // Clear previous answers
+  question.options.forEach(option => {
+    const button = document.createElement('button');
+    button.innerText = option;
+    button.classList.add('btn');
+    button.addEventListener('click', selectAnswer);
+    answerContainer.appendChild(button); });
 
 }
+
