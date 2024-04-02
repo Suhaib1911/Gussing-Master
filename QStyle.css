@@ -81,3 +81,6 @@ body {
 .button.wrong {
     background-color: red;
 }
+.correct-answer{
+    background-color: blue;
+}

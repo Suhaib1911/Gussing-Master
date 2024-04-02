@@ -95,8 +95,9 @@ function showQuestion(question) {
 
 
     if (option.correct) {
-      button.dataset.correct = option.correct;
-      button.classList.add('correct')
+    button.dataset.correct = option.correct; 
+    button.classList.add('correct-ans');
+    
     }
     button.addEventListener('click', selectAnswer);
     answerContainer.appendChild(button);
@@ -116,8 +117,8 @@ function resetState() {
 function selectAnswer(e) {
 
   const selectButton = e.target;
+  const correct = selectButton.dataset.correct ;
 
-  const correct = selectButton.dataset.correct;
   setStutus(document.body, correct)
 
   Array.from(answerContainer.children).forEach(button => {
@@ -129,7 +130,7 @@ nextButton.classList.remove('hide')
 
 
 function setStutus(element, correct) {
-  clearStutus(element)
+ clearStutus(element)
   if (correct) {
     element.classList.add('correct')
   }
