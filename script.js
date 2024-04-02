@@ -57,17 +57,17 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
 
-const imageContainer=document.getElementById('image-rec');
+const imageContainer=document.getElementById('images');
 const answerContainer=document.getElementById('answer-btn');
 
-let currentQuestionIndex = 0;
+
 let score = 0;
 let currentCategory = null;
 
 
 
 
-let shuffleQuestions;
+let shuffleQuestions, currentQuestionIndex ;
 
 function startQuiz(category) {
 
@@ -84,19 +84,30 @@ showQuestion(shuffleQuestions[currentQuestionIndex]);
 
 function showQuestion(question){
 
-  console.log(question);
+ 
   imageContainer.src=question.image;
 
   answerContainer.innerHTML = ''; // Clear previous answers
   question.options.forEach(option => {
-    const button = document
-    button.innerText = option.createElement('button');
+    const button = document.createElement('button');
+    button.innerText = option;
     button.classList.add('btn');
-    button.addEventListener('click', selectAnswer);
+  
+
+     if(option.correct){
+       button.dataset.correct=option.correct;
+     }
+  button.addEventListener('click', selectAnswer);
     answerContainer.appendChild(button);
-  });
+    });  
 
   // Increment for the next question
   currentQuestionIndex++;
+
+}
+
+function selectAnswer(){
+
+
 
 }
