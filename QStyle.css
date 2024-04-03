@@ -55,7 +55,7 @@ body {
     gap: 35px;
     row-gap: 10px;
     width: 55%;
-    background-color: red;
+ 
 }
 
 .button {
@@ -81,6 +81,10 @@ body {
 .button.wrong {
     background-color: red;
 }
-.correct-answer{
-    background-color: blue;
+
+#timer{
+
+    color: white;
+    font-size:30px ;
+
 }

@@ -60,6 +60,9 @@ document.addEventListener("DOMContentLoaded", () => {
 const imageContainer = document.getElementById('images');
 const answerContainer = document.getElementById('answer-btn');
 const nextButton = document.getElementById('next-btn');
+const timeContainer=document.getElementById("timer");
+let time=10;
+let timerStart;
 
 let score = 0;
 let currentCategory = null;
@@ -75,6 +78,7 @@ function startQuiz(category) {
   currentQuestionIndex = 0;
   score = 0;
   shuffleQuestions = questions[category].sort(() => Math.random() - .5);
+  timerStart=setInterval(timeCounter,1000)
   nextQuestion();
 }
 
@@ -87,21 +91,21 @@ function showQuestion(question) {
 
   imageContainer.src = question.image;
 
-  answerContainer.innerHTML = ''; // Clear previous answers
+  answerContainer.innerHTML = ''; 
   question.options.forEach(option => {
     const button = document.createElement('button');
     button.innerText = option;
     button.classList.add('button');
 
 
-    if (option.correct) {
-    button.dataset.correct = option.correct; 
-    button.classList.add('correct-ans');
+    if (option == question.correct) {
+    button.dataset.correct = true; 
     
     }
     button.addEventListener('click', selectAnswer);
     answerContainer.appendChild(button);
   });
+
 
 }
 
@@ -124,6 +128,7 @@ function selectAnswer(e) {
   Array.from(answerContainer.children).forEach(button => {
     setStutus(button, button.dataset.correct)
   })
+  currentQuestionIndex
 nextButton.classList.remove('hide')
 }
 
@@ -137,11 +142,26 @@ function setStutus(element, correct) {
   else {
     element.classList.add('wrong');
   }
-
 }
 
 
 function clearStutus(element) {
   element.classList.remove('correct');
   element.classList.remove('wrong');
+}
+
+function timeCounter(){
+time--;
+
+timeContainer.innerText=time;
+
+  if (time<=0) {
+     time=0;
+
+    timeContainer.innerText=time;
+  }
+
+
+
+
 }
