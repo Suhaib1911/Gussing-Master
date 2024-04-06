@@ -13,6 +13,12 @@ const questions = {
       options: ["Franz Beckenbauer", "Sergio Ramos", "Neymar Jr", "David Silva"],
       correct: "Sergio Ramos",
     },
+ {
+      image: "images/football/Luis Figo.jpeg",
+      options: ["Luis Figo", "Robert Dinro", "Kaka", "Neymar Jr"],
+      correct: "Luis Figo",
+    },
+
   ],
 
 
@@ -63,6 +69,7 @@ const nextButton = document.getElementById('next-btn');
 const timeContainer=document.getElementById("timer");
 let time=10;
 let timerStart;
+let userSelect=false;
 
 let score = 0;
 let currentCategory = null;
@@ -70,11 +77,11 @@ let currentCategory = null;
 
 
 
-let shuffleQuestions, currentQuestionIndex;
+let shuffleQuestions, currentQuestionIndex ,shuffleNext;
 
 function startQuiz(category) {
 
-  currentCategory = category;
+ currentCategory = category;
   currentQuestionIndex = 0;
   score = 0;
   shuffleQuestions = questions[category].sort(() => Math.random() - .5);
@@ -82,8 +89,11 @@ function startQuiz(category) {
   nextQuestion();
 }
 
-function nextQuestion() {
-  showQuestion(shuffleQuestions[currentQuestionIndex]);
+function nextQuestion() {  
+ 
+  shuffleNext=shuffleQuestions;
+  showQuestion(shuffleNext[currentQuestionIndex]);
+  time=10;
 }
 
 function showQuestion(question) {
@@ -120,16 +130,32 @@ function resetState() {
 
 function selectAnswer(e) {
 
+  userSelect=true;
   const selectButton = e.target;
   const correct = selectButton.dataset.correct ;
 
   setStutus(document.body, correct)
 
-  Array.from(answerContainer.children).forEach(button => {
-    setStutus(button, button.dataset.correct)
-  })
-  currentQuestionIndex
-nextButton.classList.remove('hide')
+    Array.from(answerContainer.children).forEach(button => {
+      setStutus(button, button.dataset.correct)
+    })
+
+    if(correct ){
+score++;
+currentQuestionIndex++;
+if (currentQuestionIndex>=15) {
+  clearInterval(timerStart)}
+  else{
+ setTimeout(()=>{
+ nextQuestion(); },1000)
+
+ }
+
+ }else{
+  clearInterval(timerStart)
+ }
+
+
 }
 
 
@@ -143,25 +169,30 @@ function setStutus(element, correct) {
     element.classList.add('wrong');
   }
 }
-
-
 function clearStutus(element) {
   element.classList.remove('correct');
   element.classList.remove('wrong');
 }
-
 function timeCounter(){
 time--;
 
 timeContainer.innerText=time;
 
-  if (time<=0) {
+endQuiz();
+}
+
+
+function endQuiz(){
+if (time <= 0 && !userSelect) {
+  clearInterval(timerStart)
+alert("Time out")
+timeContainer.innerText=time;
+}
+  else if (time<=0) {
      time=0;
 
     timeContainer.innerText=time;
   }
-
-
 
 
 }
