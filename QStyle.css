@@ -34,7 +34,7 @@ body {
     padding: 100px 20px;
     max-height: 200px;
     width: 60%;
-    background-color: red;
+    background-color: hsla(267, 100%, 4%, 0.995);
     border-radius: 10px;
     border: solid 7px;
     border-color: #00dbde;
@@ -60,13 +60,16 @@ body {
 
 .button {
 
-    padding: 25px 20px;
+    padding: 35px 28px;
     min-width: 159px;
     border-radius: 20px;
     text-align: left;
-    font-size: 22px;
+    font-size: 22px ;
+    color: white;
+    cursor: pointer;
+    background-color: hsla(267, 100%, 4%, 0.995);
 
-    border: 7px solid #00dbde;
+    border: 5px solid #00dbde;
 
 
 }
@@ -76,11 +79,17 @@ body {
 }
 
 .button.correct {
-    background-color: rgb(16, 205, 82);
+    background-color: rgba(0, 176, 112, 1);
+    border: 5px solid goldenrod;
+    border-radius: 20px;
+    transition: 0.7s;
 }
 .button.wrong {
-    background-color: red;
-}
+    background-color:rgba(255, 52, 89, 1);
+    border: 5px solid rgba(255, 52, 89, 1);
+    border-radius: 20px;
+     transition: 0.7s;
+}   
 
 #timer{
 

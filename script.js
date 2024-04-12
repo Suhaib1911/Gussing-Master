@@ -39,7 +39,37 @@ const questions = {
     image: "images/actors/Natalie Dormer .jpeg",
     options: ["Natalie Dormer", "Anne Hathaway", "Natalie Safin", "Saoirse Ronan"],
     correct: "Natalie Dormer"
+  }],
+
+  flag:[{
+    image:" images/flags/Portugal.jpeg",
+    options: ["Italy", "Portugal", "Spain", "China"],
+    correct: "Portugal"
+  },
+{
+  image:" images/flags/spain.jpeg",
+  options: ["Iran", "France", "Kurdistan", "Spain"],
+  correct: "Spain"
+}
+],
+
+  anime:[{
+    image: "images/anime/itadori.jpeg",
+    options: ["Yuji Itadori", "Saitama", "Mikasa Ackerman", "Light Yagami"],
+    correct: "Yuji Itadori"
+  },
+  {
+    image: "images/anime/𝙈𝙤𝙣𝙠𝙚𝙮 𝘿_ 𝙇𝙪𝙛𝙛𝙮.jpeg",
+    options: ["Ichigo Kurosaki", "Monkey D. Luffy", "Kenshin Himura", "Eren Yeager"],
+    correct: "Monkey D. Luffy"
+  }
+],
+  vedioGame:[{
+    image: "images/actors/Natalie Dormer .jpeg",
+    options: ["Natalie Dormer", "Anne Hathaway", "Natalie Safin", "Saoirse Ronan"],
+    correct: "Natalie Dormer"
   }]
+
 
 };
 
@@ -147,7 +177,7 @@ if (currentQuestionIndex>=15) {
   clearInterval(timerStart)}
   else{
  setTimeout(()=>{
- nextQuestion(); },1000)
+ nextQuestion(); },1500)
 
  }
 
