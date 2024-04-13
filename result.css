@@ -1,3 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap');
+
+
+* {
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 500;
+}
+
+
 body{
     background-color: black;
 }
@@ -13,8 +22,15 @@ body{
 
  .rectangle{
 
-    background-color: rgb(39, 112, 176);
-    min-width: 50%;
-    height: 500px;
+    background-color: rgba(9, 31, 28, 1);
+    border: 3px solid rgba(52, 255, 231, 1);
+    border-radius: 5px;
+   min-width: 65%;
+   height: 540px;
+  padding: 30px 40px ;
      
+}
+.scoreDisplay{
+    color: white;
+    font-size: 34px;
 }

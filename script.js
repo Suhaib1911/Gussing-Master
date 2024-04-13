@@ -65,10 +65,17 @@ const questions = {
   }
 ],
   vedioGame:[{
-    image: "images/actors/Natalie Dormer .jpeg",
-    options: ["Natalie Dormer", "Anne Hathaway", "Natalie Safin", "Saoirse Ronan"],
-    correct: "Natalie Dormer"
+    image: "images/videoGame/niko bellic.jpeg",
+    options: ["CJ", "Arthur Morgan", "Niko Bellic", "Mario"],
+    correct: "Niko Bellic"
+  },
+  
+  {
+    image: "images/videoGame/Ellie.jpeg",
+    options: ["Riley", "Henry", "Tess", "Ellie Williams"],
+    correct: "Ellie Williams"
   }]
+  
 
 
 };
@@ -97,6 +104,7 @@ const imageContainer = document.getElementById('images');
 const answerContainer = document.getElementById('answer-btn');
 const nextButton = document.getElementById('next-btn');
 const timeContainer=document.getElementById("timer");
+const scoreDisplay=document.getElementById("score");
 let time=10;
 let timerStart;
 let userSelect=false;
@@ -150,7 +158,6 @@ function showQuestion(question) {
 }
 
 function resetState() {
-  nextButton.classList.add('hide');
   while (answerContainer.firstChild) {
     answerContainer.removeChild(answerContainer.firstChild);
 
@@ -183,6 +190,10 @@ if (currentQuestionIndex>=15) {
 
  }else{
   clearInterval(timerStart)
+  setTimeout(()=>{
+result();
+  },1500)
+ 
  }
 
 
@@ -225,4 +236,10 @@ timeContainer.innerText=time;
   }
 
 
+}
+
+function result(){
+  
+    scoreDisplay.textContent=score;
+     window.location.href="result.html";
 }
