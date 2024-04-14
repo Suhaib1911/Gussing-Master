@@ -62,6 +62,11 @@ const questions = {
     image: "images/anime/𝙈𝙤𝙣𝙠𝙚𝙮 𝘿_ 𝙇𝙪𝙛𝙛𝙮.jpeg",
     options: ["Ichigo Kurosaki", "Monkey D. Luffy", "Kenshin Himura", "Eren Yeager"],
     correct: "Monkey D. Luffy"
+  },
+  {
+    image: "images/anime/Karma Akabane.jpeg",
+    options: ["Otosaka Yuu", "Saitama", "Eren Yeager", "Karma Akabane"],
+    correct: "Karma Akabane"
   }
 ],
   vedioGame:[{
