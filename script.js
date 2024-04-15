@@ -90,7 +90,11 @@ document.addEventListener("DOMContentLoaded", () => {
   startButtons.forEach(button => {
     button.addEventListener("click", function () {
       const category = this.getAttribute('data-category');
-      window.location.href = `Questions.html?type=${category}`;
+      if(category === "singer" || category ==="football"||category ==="actor"){
+      window.location.href = `RedQuestions.html?type=${category}`;
+    } else{
+     window.location.href = `BlueQuestions.html?type=${category}`; 
+      }
     });
   });
 
@@ -175,8 +179,9 @@ function selectAnswer(e) {
   userSelect=true;
   const selectButton = e.target;
   const correct = selectButton.dataset.correct ;
+ selectButton.classList.add('selected-border');
+  setStutus(document.body, correct);
 
-  setStutus(document.body, correct)
 
     Array.from(answerContainer.children).forEach(button => {
       setStutus(button, button.dataset.correct)
@@ -190,17 +195,15 @@ if (currentQuestionIndex>=15) {
   else{
  setTimeout(()=>{
  nextQuestion(); },1500)
-
+console.log(score)
  }
 
- }else{
-  clearInterval(timerStart)
-  setTimeout(()=>{
-result();
-  },1500)
- 
  }
-
+else{
+  currentQuestionIndex++;
+   setTimeout(()=>{
+ nextQuestion(); },1500)
+}
 
 }
 

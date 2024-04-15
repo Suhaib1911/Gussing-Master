@@ -25,12 +25,21 @@ body {
     background-color: hsla(267, 100%, 4%, 0.995);
 
 }
+.firstContainer{
 
+  display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    /* background-color: gray; */
+
+}
 .container {
 
     display: flex;
     justify-content: center;
-    align-content: center;
+    align-items: center;
     flex-direction: row;
     gap: 40px;
 
@@ -40,7 +49,7 @@ body {
 
     display: flex;
     justify-content: center;
-    align-content: center;
+    align-items: center;
     flex-direction: column;
     row-gap: 20px;
 
@@ -50,26 +59,30 @@ body {
 
 #logo {
 
-    height: 200px;
-    min-width: 200px;
+    max-height:150px ;
+    min-height: 50px;
+    min-width: 150px;
     border-radius: 50px;
 }
 
 .logo p {
     color: white;
     font-size: 24px;
+    
+    
 }
 
 
 .box {
     border: none;
     border-radius: 15px;
-    padding: 35px 70px;
-
+    padding:55px 80px;
+    
+   
 }
 
 .box-red {
-
+ 
     background-color: none;
     /* border: 4px solid;
 border-color: rgba(255, 0, 153, 1); */
@@ -78,7 +91,6 @@ border-color: rgba(255, 0, 153, 1); */
 }
 
 .box-blue {
-
     background-color: none;
     /* border: 4px solid;
 border-color:#00dbde; */
@@ -91,29 +103,35 @@ border-color:#00dbde; */
 
 
 .box-red button {
-
+ display:flex ;
+    flex-direction: column;
+    align-items: center;
+    width: 300px;
     background-color: hsla(297, 100%, 4%, 0.995);
     border: dashed;
     border-color: rgba(255, 0, 153, 1);
     border-radius: 12px;
-    padding: 20px 60px;
+    padding: 30px 85px;
     min-width: 200px;
     color: rgba(255, 0, 153, 1);
     font-size: 20px;
     cursor: pointer;
     text-align: center;
     z-index: 1;
-    max-width: 320px;
+    min-width: 100px;
 
 }
 
 .box-blue button {
-    max-width: 250px;
+    display:flex ;
+    flex-direction: column;
+ 
+    width: 300px;
     background-color: #0d1218;
     border: dashed;
     border-radius: 15px;
-    padding: 20px 45px;
-    min-width: 200px;
+    padding: 30px 85px;
+    min-width: 100px;
     color: #00dbde;
     font-size: 20px;
     align-items: center;

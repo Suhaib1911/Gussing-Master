@@ -37,7 +37,7 @@ body {
     background-color: hsla(267, 100%, 4%, 0.995);
     border-radius: 10px;
     border: solid 7px;
-    border-color: #00dbde;
+    border-color: rgba(255, 0, 153, 1);
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -64,12 +64,12 @@ body {
     min-width: 159px;
     border-radius: 20px;
     text-align: left;
-    font-size: 22px ;
+    font-size: 26px ;
     color: white;
     cursor: pointer;
     background-color: hsla(267, 100%, 4%, 0.995);
 
-    border: 5px solid #00dbde;
+    border: 5px solid rgba(255, 0, 153, 1);
 
 
 }
@@ -80,20 +80,25 @@ body {
 
 .button.correct {
     background-color: rgba(0, 176, 112, 1);
-    border: 5px solid goldenrod;
+     border: 5px solid rgba(0, 176, 112, 1);
     border-radius: 20px;
-    transition: 0.7s;
+    transition: 0.4s;
 }
 .button.wrong {
     background-color:rgba(255, 52, 89, 1);
     border: 5px solid rgba(255, 52, 89, 1);
     border-radius: 20px;
-     transition: 0.7s;
+     transition: 0.4s;
 }   
 
 #timer{
 
     color: white;
     font-size:30px ;
+
+}
+.button.selected-border{
+ border: 5px solid goldenrod;
+  border-radius: 20px;
 
 }
