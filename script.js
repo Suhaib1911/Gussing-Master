@@ -1,6 +1,5 @@
 
 
-
 const questions = {
   football: [
     {
@@ -111,7 +110,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
 const imageContainer = document.getElementById('images');
 const answerContainer = document.getElementById('answer-btn');
-const nextButton = document.getElementById('next-btn');
 const timeContainer=document.getElementById("timer");
 const scoreDisplay=document.getElementById("score");
 let time=10;
@@ -122,8 +120,7 @@ let score = 0;
 let currentCategory = null;
 
 
-
-
+ 
 let shuffleQuestions, currentQuestionIndex ,shuffleNext;
 
 function startQuiz(category) {
@@ -137,10 +134,13 @@ function startQuiz(category) {
 }
 
 function nextQuestion() {  
- 
+ time=10;
+ clearInterval(timerStart);
+  userSelect=false;
   shuffleNext=shuffleQuestions;
   showQuestion(shuffleNext[currentQuestionIndex]);
-  time=10;
+  timerStart=setInterval(timeCounter,1000)
+ 
 }
 
 function showQuestion(question) {
@@ -225,23 +225,30 @@ function clearStutus(element) {
 function timeCounter(){
 time--;
 
-timeContainer.innerText=time;
+timeContainer.innerText=time; 
 
-endQuiz();
+if (time <= 0 && !userSelect) {
+
+  selectAnsweTimeOut();
 }
 
+}
+
+function selectAnsweTimeOut(){
+  clearInterval(timerStart);
+  
+
+  setTimeout(() => {
+    currentQuestionIndex++;
+    nextQuestion();
+    
+  },0 );
+  
+
+}
 
 function endQuiz(){
-if (time <= 0 && !userSelect) {
-  clearInterval(timerStart)
-alert("Time out")
-timeContainer.innerText=time;
-}
-  else if (time<=0) {
-     time=0;
 
-    timeContainer.innerText=time;
-  }
 
 
 }
