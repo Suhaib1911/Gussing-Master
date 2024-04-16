@@ -30,6 +30,10 @@ const questions = {
     image: "images/singer/lana del rey.jpeg",
     correct: "Lana Del Rey",
     options: ["Lana Del Rey", "Tylor Swift", "Elvis Presley", "Amy Winehous"]
+  },  {
+    image: "images\singer\2pac.jpg",
+    correct: "2Pac",
+    options: ["2Pac", "Tylor Swift", "Elvis Presley", "Amy Winehous"]
   },
   ],
 
