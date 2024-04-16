@@ -17,6 +17,11 @@ const questions = {
       options: ["Luis Figo", "Robert Dinro", "Kaka", "Neymar Jr"],
       correct: "Luis Figo",
     },
+    {
+    image: "images/football/Antony.jpg",
+      options: ["Neres", "Fermino", "Callagher", "Antony"],
+      correct: "Antony",
+    }
 
   ],
 
