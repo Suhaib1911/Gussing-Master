@@ -21,7 +21,48 @@ const questions = {
     image: "images/football/Antony.jpg",
       options: ["Neres", "Fermino", "Callagher", "Antony"],
       correct: "Antony",
-    }
+    },
+    {
+      image: "images/football/azmon.jpg",
+        options: ["Mehdi Taremi", "Sardar Azmoun", "Jahanbakhsh", "Behramvand"],
+        correct: "Sardar Azmoun",
+      },
+      {
+        image: "images/football/belli.jpg",
+          options: ["Bellingham", "Gomez", "Rodri", "Jackson"],
+          correct: "Bellingham",
+        },
+        {
+          image: "images/football/dovbyk.jpg",
+            options: ["Zenchenko", "Lunnin", "Dovbyk", "Hoijland"],
+            correct: "Dovbyk",
+          },
+          {
+            image: "images/football/gavi.jpg",
+              options: ["Pedri", "Lamin Yamal", "Dani Olmo", "Gavi"],
+              correct: "Gavi",
+            },
+            {
+              image: "images/football/grealish.jpg",
+                options: ["Phil Foden", "Jack Grealish", "Robertson", "Watkins"],
+                correct: "Jack Grealish",
+              },
+              {
+                image: "images/football/havertz.jpg",
+                  options: ["Kai Havertz", "Buyako Saka", "Xhaka", "Julian Brant"],
+                  correct: "Kai Havertz",
+                },
+                {
+                  image: "images/football/martinez.jpg",
+                    options: ["Onana", "Patriucio", "Pickford", "Martinez"],
+                    correct: "Martinez",
+                  },
+                  {
+                    image: "images/football/theo.jpg",
+                      options: ["Lucas Hernandez", "Theo Hernandez", "Carabia", "Darmian"],
+                      correct: "Theo Hernandez",
+                    },  
+      
 
   ],
 
