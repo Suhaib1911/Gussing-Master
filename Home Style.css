@@ -88,6 +88,7 @@ body {
 border-color: rgba(255, 0, 153, 1); */
     position: relative;
     overflow: hidden;
+    
 }
 
 .box-blue {
@@ -199,7 +200,7 @@ border-color:#00dbde; */
 
     content: '';
     position: absolute;
-    background: hsla(0, 0%, 0%, 0.95);
+    background: hsla(267, 100%, 4%, 0.995);
     inset: 5px;
     border-radius: 16px;
 

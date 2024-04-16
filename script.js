@@ -243,6 +243,12 @@ function selectAnswer(e) {
  selectButton.classList.add('selected-border');
   setStutus(document.body, correct);
 
+  const allButtons=document.querySelectorAll('button');
+
+allButtons.forEach(button=>{
+  button.disabled=true;
+  button.style.pointerEvents='none';
+});
 
     Array.from(answerContainer.children).forEach(button => {
       setStutus(button, button.dataset.correct)
