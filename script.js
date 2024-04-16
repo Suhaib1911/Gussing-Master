@@ -240,7 +240,7 @@ function selectAnswer(e) {
     if(correct ){
 score++;
 currentQuestionIndex++;
-if (currentQuestionIndex>=15) {
+if (currentQuestionIndex>=10) {
   clearInterval(timerStart)}
   else{
  setTimeout(()=>{
