@@ -102,3 +102,22 @@ body {
   border-radius: 20px;
 
 }
+
+.timer
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: red;
+    position: relative;
+
+}
+
+.timer-img
+{
+     position:absolute;
+}
+
+.time{
+    font-size: 50px;
+}
