@@ -62,6 +62,17 @@ const questions = {
                       options: ["Lucas Hernandez", "Theo Hernandez", "Carabia", "Darmian"],
                       correct: "Theo Hernandez",
                     },  
+                      {
+                        image: "images/football/dejong.jpg",
+                          options: ["Van Debeek", "Wijnaldom", "De Jong", "Van Djik"],
+                          correct: "De Jong",
+                        },  
+                        {
+                          image: "images/football/deligt.jpg",
+                            options: ["De Ligt", "Dumfirs", "Kimmich", "De Pay"],
+                            correct: "De Ligt",
+                          }, 
+                    
       
 
   ],
