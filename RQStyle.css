@@ -73,6 +73,12 @@ body {
 
 
 }
+.button:hover{
+ background-color:rgba(255, 0, 153, 1);
+ color: hsla(267, 100%, 4%, 0.995);
+ transition: 0.9s;
+
+}
 
 .hide {
     display: none;
