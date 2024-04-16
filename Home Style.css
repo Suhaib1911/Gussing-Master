@@ -200,7 +200,7 @@ border-color:#00dbde; */
 
     content: '';
     position: absolute;
-    background: hsla(267, 100%, 4%, 0.995);
+    background: hsl(0, 0%, 0%);
     inset: 5px;
     border-radius: 16px;
 
@@ -211,7 +211,7 @@ border-color:#00dbde; */
 
     content: '';
     position: absolute;
-    background: hsla(0, 0%, 0%, 0.95);
+    background: hsl(0, 0%, 0%);
     inset: 5px;
     border-radius: 16px;
 
