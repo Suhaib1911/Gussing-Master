@@ -89,7 +89,7 @@ document.addEventListener("DOMContentLoaded", () => {
   startButtons.forEach(button => {
     button.addEventListener("click", function () {
       const category = this.getAttribute('data-category');
-      if(category === "singer" || category ==="football"||category ==="actor"){
+      if(category === "singer" || category ==="football"||category ==="flag"){
       window.location.href = `RedQuestions.html?type=${category}`;
     } else{
      window.location.href = `BlueQuestions.html?type=${category}`; 
