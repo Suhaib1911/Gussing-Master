@@ -209,6 +209,7 @@ function showQuestion(question) {
 
   imageContainer.src = question.image;
 
+
   answerContainer.innerHTML = ''; 
   question.options.forEach(option => {
     const button = document.createElement('button');
@@ -288,11 +289,11 @@ function setStutus(element, correct) {
 function clearStutus(element) {
   element.classList.remove('correct');
   element.classList.remove('wrong');
-}
+} 
 function timeCounter(){
 time--;
 
-timeContainer.innerText=time; 
+timeContainer.innerHTML=time; 
 
 if (time <= 0 && !userSelect) {
 

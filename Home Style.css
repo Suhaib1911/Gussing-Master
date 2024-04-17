@@ -107,38 +107,37 @@ border-color:#00dbde; */
  display:flex ;
     flex-direction: column;
     align-items: center;
-    width: 300px;
+    text-align: center;
+   width: 350px; 
     background-color: hsla(297, 100%, 4%, 0.995);
     border: dashed;
     border-color: rgba(255, 0, 153, 1);
     border-radius: 12px;
-    padding: 30px 85px;
-    min-width: 200px;
+    padding: 30px 65px;
     color: rgba(255, 0, 153, 1);
     font-size: 20px;
     cursor: pointer;
-    text-align: center;
+     
     z-index: 1;
-    min-width: 100px;
+  
 
 }
 
 .box-blue button {
     display:flex ;
     flex-direction: column;
- 
-    width: 300px;
+ align-items: center;
+text-align: center;
+    width: 350px;
     background-color: #0d1218;
     border: dashed;
     border-radius: 15px;
-    padding: 30px 85px;
+    padding: 30px 75px;
     min-width: 100px;
     color: #00dbde;
     font-size: 20px;
-    align-items: center;
     border-color: #00dbde;
     cursor: pointer;
-    text-align: center;
     z-index: 1;
 }
 

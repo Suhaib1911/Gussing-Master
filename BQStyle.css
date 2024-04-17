@@ -80,9 +80,7 @@ body {
 
 }
 
-.hide {
-    display: none;
-}
+
 
 .button.correct {
     background-color: rgba(0, 176, 112, 1);
@@ -104,26 +102,27 @@ body {
 
 }
 .button.selected-border{
- border: 5px solid goldenrod;
+ border: 5px solid rgb(249, 233, 9);
   border-radius: 20px;
 
 }
 
-.timer
-{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background-color: red;
-    position: relative;
-
+.time-container {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-color: hsla(267, 100%, 4%, 0.995);
+  border:10px #00dbde solid;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
-.timer-img
-{
-     position:absolute;
+.time {
+  font-size: 24px; 
 }
 
-.time{
-    font-size: 50px;
+.timer-img {
+  width: 50px; 
+  height: 50px;
 }
