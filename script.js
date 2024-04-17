@@ -165,7 +165,7 @@ options: ["Raj Komar","Amitabah","Amir Khan","Akshay Kumar"],
   
 ],
 
-  flag:[{
+  HistoricalFigures:[{
     image:" images/flags/Portugal.jpeg",
     options: ["Italy", "Portugal", "Spain", "China"],
     correct: "Portugal"
