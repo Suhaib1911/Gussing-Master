@@ -72,7 +72,17 @@ const questions = {
                             options: ["De Ligt", "Dumfirs", "Kimmich", "De Pay"],
                             correct: "De Ligt",
                           }, 
-                    
+                          {
+                            image: "images/football/doku.jpg",
+                              options: ["De Ligt", "Dumfirs", "Kimmich", "De Pay"],
+                              correct: "De Ligt",
+                            }, 
+                            {
+                              image: "images/football/garnacho.jpg",
+                                options: ["De Ligt", "Dumfirs", "Kimmich", "De Pay"],
+                                correct: "De Ligt",
+                              }, 
+                        
       
 
   ],
