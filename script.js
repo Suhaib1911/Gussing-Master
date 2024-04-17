@@ -72,7 +72,17 @@ const questions = {
                             options: ["De Ligt", "Dumfirs", "Kimmich", "De Pay"],
                             correct: "De Ligt",
                           }, 
-                    
+                          {
+                            image: "images/football/doku.jpg",
+                              options: ["De Ligt", "Dumfirs", "Kimmich", "De Pay"],
+                              correct: "De Ligt",
+                            }, 
+                            {
+                              image: "images/football/garnacho.jpg",
+                                options: ["De Ligt", "Dumfirs", "Kimmich", "De Pay"],
+                                correct: "De Ligt",
+                              }, 
+                        
       
 
   ],
@@ -99,7 +109,61 @@ const questions = {
     image: "images/actors/Natalie Dormer .jpeg",
     options: ["Natalie Dormer", "Anne Hathaway", "Natalie Safin", "Saoirse Ronan"],
     correct: "Natalie Dormer"
-  }],
+  },
+  {
+    image: "images/actors/ana.jpg",
+    options: ["Kate Winslet","Shannon Whirry","Ana De Armas","Natasha"],
+    correct: "Ana De Armas"
+  },
+  {
+    image: "images/actors/egin.jpg",
+    options: ["Egin Altan","Ali Yoco","Burak Yilmaz","Kann"],
+    correct: "Egin Altan"
+  },
+  {
+    image: "images/actors/emila.jpg",
+    options: ["Sophia Turner","Emila Clarck","Nathalie","Hannah Waddingham"],
+    correct: "Emila Clarck"
+  },
+  {
+    image: "images/actors/natasha.jpg",
+    options: ["Julia Roberts","Emma Watson","Natasha Romanoff","Akiko Iwase"],
+    correct: "Natasha Romanoff"
+  },
+  {
+    image: "images/actors/peaky.jpg",
+    options: ["Cilian Murphy","Brad bitt","Michael Caine","Kit Harington"],
+    correct: "Cilian Murphy"
+  },
+  {
+    image: "images/actors/robert.jpg",
+    options: ["Robert Downey","Leonardo DiCaprio","Will Smith","Paul Anderson"],
+    correct: "Robert Downey"
+  },
+  
+
+  {
+    image: "images/actors/amir.jpg",
+options: ["Raj Komar","Amitabah","Amir Khan","Akshay Kumar"],
+    correct: "Amir Khan"
+  },
+  {
+    image: "images/actors/Sandra.jpg",
+    options: ["Nicola Kidman","Sandra Bullock","Kate Winslet","Charlize Theron"],
+    correct: "Sandra Bullock"
+  },
+  {
+    image: "images/actors/megan fox.jpg",
+    options: ["Megan Fox","Penelope Cruz","BObbie Phillips","Angel Conwell"],
+    correct: "Megan Fox"
+  },
+  {
+    image: "images/actors/disha.jpg",
+    options: ["Tara Sutaria","Ananya Panday","Disha Pattani","Huma Qureshi"],
+    correct: "Disha Pattani"
+  },
+  
+],
 
   flag:[{
     image:" images/flags/Portugal.jpeg",
