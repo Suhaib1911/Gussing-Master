@@ -74,8 +74,8 @@ body {
 
 }
 .button:hover{
- background-color:#00dbde;
- color: hsla(267, 100%, 4%, 0.995);
+ background-color:#06adb0;
+ color: white;
  transition: 1s;
 
 }
@@ -112,7 +112,7 @@ body {
   height: 100px;
   border-radius: 50%;
   background-color: hsla(267, 100%, 4%, 0.995);
-  border:10px #00dbde solid;
+  border:8px #00dbde solid;
   display: flex;
   justify-content: center;
   align-items: center;

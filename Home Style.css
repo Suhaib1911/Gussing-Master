@@ -113,7 +113,7 @@ border-color:#00dbde; */
     border: dashed;
     border-color: rgba(255, 0, 153, 1);
     border-radius: 12px;
-    padding: 30px 65px;
+    padding: 35px 65px;
     color: rgba(255, 0, 153, 1);
     font-size: 20px;
     cursor: pointer;
@@ -132,7 +132,7 @@ text-align: center;
     background-color: #0d1218;
     border: dashed;
     border-radius: 15px;
-    padding: 30px 75px;
+    padding: 35px 65px;
     min-width: 100px;
     color: #00dbde;
     font-size: 20px;
