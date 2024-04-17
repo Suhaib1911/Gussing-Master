@@ -131,7 +131,7 @@ const questions = {
     correct: "Natasha Romanoff"
   },
   {
-    image: "images/actors/peaky.jpg",
+    image: "images/actors/peaky.jpeg",
     options: ["Cilian Murphy","Brad bitt","Michael Caine","Kit Harington"],
     correct: "Cilian Murphy"
   },
@@ -166,15 +166,21 @@ options: ["Raj Komar","Amitabah","Amir Khan","Akshay Kumar"],
 ],
 
   HistoricalFigures:[{
-    image:" images/flags/Portugal.jpeg",
-    options: ["Italy", "Portugal", "Spain", "China"],
-    correct: "Portugal"
+    image:"images/flags/albert.jpg",
+    options: ["Albert Enistein", "Charles Decins", "Marlie Curie", "Isac Naston"],
+    correct: "Albert Enistein"
   },
 {
-  image:" images/flags/spain.jpeg",
-  options: ["Iran", "France", "Kurdistan", "Spain"],
-  correct: "Spain"
-}
+  image:" images/flags/marie cure.jpg",
+  options: ["Ncola Tesla", "Marlie Curie", "Cleopatre", "Fisagors"],
+  correct: "Marlie Curie"
+},
+{
+  image:" images/flags/tesla.jpg",
+  options: ["Nicola Tesla", "Marlie Curie", "charles decnis", "Fisagors"],
+  correct: "Nicola Tesla"
+},
+
 ],
 
   anime:[{
@@ -203,7 +209,8 @@ options: ["Raj Komar","Amitabah","Amir Khan","Akshay Kumar"],
     image: "images/videoGame/Ellie.jpeg",
     options: ["Riley", "Henry", "Tess", "Ellie Williams"],
     correct: "Ellie Williams"
-  }]
+  },
+]
   
 
 
