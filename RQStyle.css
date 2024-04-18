@@ -62,7 +62,7 @@ body {
 
     padding: 35px 28px;
     min-width: 159px;
-    border-radius: 20px;
+    border-radius: 12px;
     text-align: left;
     font-size: 26px ;
     color: white;
@@ -83,27 +83,28 @@ body {
 
 
 .button.correct {
+    border-radius: 12px;
     background-color: rgba(0, 176, 112, 1);
      border: 5px solid rgba(0, 176, 112, 1);
-    border-radius: 20px;
     transition: 0.4s;
 }
 .button.wrong {
+    
     background-color:rgba(255, 52, 89, 1);
     border: 5px solid rgba(255, 52, 89, 1);
-    border-radius: 20px;
      transition: 0.4s;
+     border-radius: 12px;
 }   
 
 #timer{
 
     color: white;
-    font-size:30px ;
+    font-size:44px ;
 
 }
 .button.selected-border{
  border: 5px solid goldenrod;
-  border-radius: 20px;
+
 
 }
 .time-container {
@@ -115,10 +116,8 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
+  
 }
 
-.time {
-  font-size: 24px; 
-}
 
 
