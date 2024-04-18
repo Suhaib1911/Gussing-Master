@@ -102,6 +102,93 @@ const questions = {
     correct: "2Pac",
     options: ["2Pac", "Tylor Swift", "Elvis Presley", "Amy Winehous"]
   },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+
+
   ],
 
 
@@ -162,6 +249,52 @@ options: ["Raj Komar","Amitabah","Amir Khan","Akshay Kumar"],
     options: ["Tara Sutaria","Ananya Panday","Disha Pattani","Huma Qureshi"],
     correct: "Disha Pattani"
   },
+  {
+    
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
   
 ],
 
@@ -179,6 +312,76 @@ options: ["Raj Komar","Amitabah","Amir Khan","Akshay Kumar"],
   image:" images/flags/tesla.jpg",
   options: ["Nicola Tesla", "Marlie Curie", "charles decnis", "Fisagors"],
   correct: "Nicola Tesla"
+},
+{
+  image:"image/.jpg",
+  correct:"",
+  options: ["","","",""]
+},
+{
+  image:"image/.jpg",
+  correct:"",
+  options: ["","","",""]
+},
+{
+  image:"image/.jpg",
+  correct:"",
+  options: ["","","",""]
+},
+{
+  image:"image/.jpg",
+  correct:"",
+  options: ["","","",""]
+},
+{
+  image:"image/.jpg",
+  correct:"",
+  options: ["","","",""]
+},
+{
+  image:"image/.jpg",
+  correct:"",
+  options: ["","","",""]
+},
+{
+  image:"image/.jpg",
+  correct:"",
+  options: ["","","",""]
+},
+{
+  image:"image/.jpg",
+  correct:"",
+  options: ["","","",""]
+},
+{
+  image:"image/.jpg",
+  correct:"",
+  options: ["","","",""]
+},
+{
+  image:"image/.jpg",
+  correct:"",
+  options: ["","","",""]
+},
+{
+  image:"image/.jpg",
+  correct:"",
+  options: ["","","",""]
+},
+{
+  image:"image/.jpg",
+  correct:"",
+  options: ["","","",""]
+},
+{
+  image:"image/.jpg",
+  correct:"",
+  options: ["","","",""]
+},
+{
+  image:"image/.jpg",
+  correct:"",
+  options: ["","","",""]
 },
 
 ],
@@ -209,6 +412,116 @@ options: ["Raj Komar","Amitabah","Amir Khan","Akshay Kumar"],
     image: "images/videoGame/Ellie.jpeg",
     options: ["Riley", "Henry", "Tess", "Ellie Williams"],
     correct: "Ellie Williams"
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
+  },
+  {
+    image:"image/.jpg",
+    correct:"",
+    options: ["","","",""]
   },
 ]
   
