@@ -89,103 +89,108 @@ const questions = {
 
 
   singer: [{
-    image: "images/singer/tylor.jpeg",
+    image: "images/singer/taylor.jpg",
     correct: "Tylor Swift",
-    options: ["50Cent", "Tylor Swift", "balck Pink", "Sana Barznji"]
+    options: ["Adele", "Tylor Swift", "Amel Bent", "Fanny"]
   },
   {
-    image: "images/singer/lana del rey.jpeg",
+    image: "images/singer/lana.jpg",
     correct: "Lana Del Rey",
-    options: ["Lana Del Rey", "Tylor Swift", "Elvis Presley", "Amy Winehous"]
+    options: ["Lana Del Rey", "Miley Cyrus ", "Elvis Presley", "Amy Winehous"]
   },  {
     image: "images/singer/2pac.jpg",
     correct: "2Pac",
-    options: ["2Pac", "Tylor Swift", "Elvis Presley", "Amy Winehous"]
+    options: ["2Pac", "50Cent", "21Svage", "24K-Golden"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/singer/ahmetkaya.jpg",
+    correct:"Ahmet Kaya",
+    options: ["Hivron","Musa Eroglu","Ahmet Kaya","Ali Tach"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/singer/alexander.jpg",
+    correct:"Alexander rybak",
+    options: ["Jony.me","Stephen Sanchez","Modern Talking","Alexander rybak"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/singer/dlniay.jpg",
+    correct:"Dilniya Rezaze",
+    options: ["Chopy Fatah","Dilniya Rezaze","Samira Karzan","Leila Fariqi"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/singer/enisa.jpg",
+    correct:"Enisa",
+    options: ["Enisa","Enca","Dhorta Dora","Nicki Manaj"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/singer/faozia.jpg",
+    correct:"Faouzia",
+    options: ["Rikia Magha","Manal","Faouzia","Sofia Essaidi"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/singer/lauv.jpg",
+    correct:"Lauv",
+    options: ["Harry Styles","Douzi","Lauv","Sam Smith"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/singer/nazdar.jpg",
+    correct:"Nazdar Cziri",
+    options: ["Rojan Ahmed","Vajeen","Jine Atrushi","Nazdar Cziri"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/singer/nurullah.jpg",
+    correct:"Nurullah Demeric",
+    options: ["Ali Ten","Nurullah Demeric","Shayan Omer","Arziv Abbas"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/singer/olivia.jpg",
+    correct:"Olivia Rodrigo",
+    options: ["Olivia Rodrigo","Beyonce","Kate Bush","Kate Perry"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/singer/rakhim.jpg",
+    correct:"Rakhim",
+    options: ["Victor Tsoi","Rakhim","Sergey Lazarev","Seegey Zhukov"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/singer/sherin.jpg",
+    correct:"Sherine Abdel Wahab",
+    options: ["Nancy Ajram","Sajida Obeyd","Sherine Abdel Wahab","Najwa Karem"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/singer/xece.jpg",
+    correct:"Xece",
+    options: ["Befrin","Koma Hevi","Xece","Kurdistan"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/singer/bella.jpg",
+    correct:"Bella Poarch",
+    options: ["Doja Cat","Dashatarann","Ariana Grande","Bella Poarch"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/singer/erdawan.jpg",
+    correct:"Erdawan Zaxoy",
+    options: ["Ayas Zaxoy","Erdawan Zaxoy","Ciwan Hajo","Taha Tehsin"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/singer/indila.jpg",
+    correct:"Indila",
+    options: ["Carle Bruni","Indila","Paradis","Dalida"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/singer/arman malik.jpg",
+    correct:"Arman Malik",
+    options: ["Amit Mishrah","Shankar","Artij Singh","Arman Malik"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/singer/samiyusuf.jpg",
+    correct:"Sami Yusuf",
+    options: ["Sami Yusuf","Maher Zain","Adnan Sami","Ali Zafar"]
+  },
+  {
+    image:"images/singer/cee.jpg",
+    correct:"Central Cee",
+    options: ["Eminem","Central Cee","Bizzey","Zymba"]
   },
 
 
