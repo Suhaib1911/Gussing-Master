@@ -203,11 +203,6 @@ const questions = {
     correct: "Ana De Armas"
   },
   {
-    image: "images/actors/egin.jpg",
-    options: ["Egin Altan","Ali Yoco","Burak Yilmaz","Kann"],
-    correct: "Egin Altan"
-  },
-  {
     image: "images/actors/emila.jpg",
     options: ["Sophia Turner","Emila Clarck","Nathalie","Hannah Waddingham"],
     correct: "Emila Clarck"
@@ -400,7 +395,164 @@ options: ["Raj Komar","Amitabah","Amir Khan","Akshay Kumar"],
     image: "images/anime/Karma Akabane.jpeg",
     options: ["Otosaka Yuu", "Saitama", "Eren Yeager", "Karma Akabane"],
     correct: "Karma Akabane"
+  },
+  {
+    image: "images/anime/Angelo Lagusa.jpg",
+    options: ["Ichigo Kurosaki", "Nero Vanetti", "Angelo Lagusa", "Rin Okumura"],
+    correct: "Angelo Lagusa"
+  },
+  {
+    image: "images/anime/Akame.jpg",
+    options: ["Nagisa Shiota", "Akame", "Kaede Kayano", "Atsushi Nakajima"],
+    correct: "Akame"
+  },
+  {
+    image: "images/anime/Osamu Dazai.jpg",
+    options: ["Shouta Aizawa", "Amaimon", "Lubbock", "Osamu Dazai"],
+    correct: "Osamu Dazai"
+  },
+  {
+    image: "images/anime/Tsubasa Oozora.jpg",
+    options: ["Tsubasa Oozora", "Taro Misaki", "Kojiro Hyuga", "Big Mom"],
+    correct: "Tsubasa Oozora"
+  },
+  {
+    image: "images/anime/Joseph Joestar.jpg",
+    options: ["Kaido", "Joseph Joestar", "Dio Brando", "Gin Ichimaru"],
+    correct: "Joseph Joestar"
+  },
+  {
+    image: "images/anime/Law Trafalgar.jpg",
+    options: ["Kakashi", "Shanks", "Law Trafalgar", "Ichigo"],
+    correct: "Law Trafalgar"
+  },
+  {
+    image: "images/anime/Sabo.jpg",
+    options: ["Shouto Todoroki", "Buggy", "Monkey D. Garp", "Sabo"],
+    correct: "Sabo"
+  },
+  {
+    image: "images/anime/Zoro Roronoa.jpg",
+    options: ["Zoro Roronoa", "Sanji", "Broly", "Gon Freecss"],
+    correct: "Zoro Roronoa"
+  },
+  {
+    image: "images/anime/Rin Okumura.jpg",
+    options: ["Jiraiya", "Rin Okumura", "Nice Holystone", "Kotaru Katsura"],
+    correct: "Rin Okumura"
+  },
+  {
+    image: "images/anime/Nico Robin.jpg",
+    options: ["Kyouka Izumi", "Akiko Yosano", "Nico Robin", "Nami"],
+    correct: "Nico Robin"
+  },
+  {
+    image: "images/anime/Chelsea.jpg",
+    options: ["Mine", "Kido", "Akame", "Chelsea"],
+    correct: "Chelsea"
+  },
+  {
+    image: "images/anime/Mikasa Ackerman.jpg",
+    options: ["Nobara Kugisaki", "Mikasa Ackerman", "Hinata Hyuga", "Erza Scarlet"],
+    correct: "Mikasa Ackerman"
+  },
+  {
+    image: "images/anime/Erza Scarlet.jpg",
+    options: ["Erza Scarlet", "Sasha Braus", "Tsunade", "Temari"],
+    correct: "Erza Scarlet"
+  },
+  {
+    image: "images/anime/Nezuko Kamado.jpg",
+    options: ["Otosaka Yuu", "Nezuko Kamado", "Eren Yeager", "Karma Akabane"],
+    correct: "Nezuko Kamado"
+  },
+  {
+    image: "images/anime/Dio Brando.jpg",
+    options: ["Rey Mysterio", "Kakashi", "Dio Brando", "Joseph Joestar"],
+    correct: "Dio Brando"
+  },
+  {
+    image: "images/anime/Tomura Shigaraki.jpg",
+    options: ["All Might", "One for All", "Rias Gremory", "Tomura Shigaraki"],
+    correct: "Tomura Shigaraki"
+  },
+  {
+    image: "images/anime/Roy Mustang.jpg",
+    options: ["Roy Mustang", "Edward Elric", "Shouta Aizawa", "Lust"],
+    correct: "Roy Mustang"
+  },
+  {
+    image: "images/anime/Kushina Uzumaki.jpg",
+    options: ["Mikasa Ackerman", "Kushina Uzumaki", "Hinata Hyuga", "Rin Tohsaka"],
+    correct: "Kushina Uzumaki"
   }
+  ,
+  {
+    image: "images/anime/Kurama.jpg",
+    options: ["Son Goku", "Shukaku", "Kurama", "Isobu"],
+    correct: "Kurama"
+  }
+  ,
+  {
+    image: "images/anime/Son Goku.jpg",
+    options: ["Son Goku", "Shukaku", "Kurama", "Isobu"],
+    correct: "Son Goku"
+  }
+  ,
+  {
+    image: "images/anime/Johan Liebert.jpg",
+    options: ["Alex Louis Armstrong", "Heinrich Lunge", "Kenzou Tenma", "Johan Liebert"],
+    correct: "Johan Liebert"
+  }
+  ,
+  {
+    image: "images/anime/Nagisa Shiota.jpg",
+    options: ["Nagisa Shiota", "Tsuyu Asui", "Denki Kaminari", "Bulat"],
+    correct: "Nagisa Shiota"
+  }
+  ,
+  {
+    image: "images/anime/Scar.jpg",
+    options: ["All Might", "Scar", "Greed", "Akiko Yosano"],
+    correct: "Scar"
+  }
+  ,
+  {
+    image: "images/anime/Kohaku.jpg",
+    options: ["Kohaku", "Kyouka Izumi", "Rias Gremory", "Saber"],
+    correct: "Kohaku"
+  }
+  ,
+  {
+    image: "images/anime/Natsu Dragneel.jpg",
+    options: ["Kojiro Hyuga", "Natsu Dragneel", "Gray Fullbuster", "Gin"],
+    correct: "Natsu Dragneel"
+  }
+  ,
+  {
+    image: "images/anime/Ken Kaneki.jpg",
+    options: ["Akiko Yosano", "Naruto", "Ken Kaneki", "Natsu Dragneel"],
+    correct: "Ken Kaneki"
+  }
+  ,
+  {
+    image: "images/anime/Uta.jpg",
+    options: ["Uta", "Ken Kaneki", "Yuuga Aoyama", "Tarou Misaki"],
+    correct: "Uta"
+  }
+  ,
+  {
+    image: "images/anime/Jellal Fernandes.jpg",
+    options: ["Shisui Uchiha", "Gajeel Redfox", "Natsu Dragneel", "Jellal Fernandes"],
+    correct: "Jellal Fernandes"
+  }
+  ,
+  {
+    image: "images/anime/Escanor.jpg",
+    options: ["Kenpachi Zaraki", "Eto", "Escanor", "Ban"],
+    correct: "Escanor"
+  }
+
 ],
   vedioGame:[{
     image: "images/videoGame/niko bellic.jpeg",
@@ -534,7 +686,7 @@ document.addEventListener("DOMContentLoaded", () => {
   startButtons.forEach(button => {
     button.addEventListener("click", function () {
       const category = this.getAttribute('data-category');
-      if(category === "singer" || category ==="football"||category ==="flag"){
+      if(category === "singer" || category ==="football"||category ==="HistoricalFigures"){
       window.location.href = `RedQuestions.html?type=${category}`;
     } else{
      window.location.href = `BlueQuestions.html?type=${category}`; 
