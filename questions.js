@@ -196,7 +196,7 @@ const questions = {
   
   
     actor: [{
-      image: "images/actors/Natalie Dormer .jpeg",
+      image: "images/actors/natalia.jpg",
       options: ["Natalie Dormer", "Anne Hathaway", "Natalie Safin", "Saoirse Ronan"],
       correct: "Natalie Dormer"
     },
@@ -212,8 +212,8 @@ const questions = {
     },
     {
       image: "images/actors/natasha.jpg",
-      options: ["Julia Roberts","Emma Watson","Natasha Romanoff","Akiko Iwase"],
-      correct: "Natasha Romanoff"
+      options: ["Julia Roberts","Emma Watson","Scarlett Johansson","Akiko Iwase"],
+      correct: "Scarlett Johansson"
     },
     {
       image: "images/actors/peaky.jpeg",
@@ -233,7 +233,7 @@ const questions = {
       correct: "Amir Khan"
     },
     {
-      image: "images/actors/Sandra.jpg",
+      image: "images/actors/sandra.jpg",
       options: ["Nicola Kidman","Sandra Bullock","Kate Winslet","Charlize Theron"],
       correct: "Sandra Bullock"
     },
@@ -243,15 +243,15 @@ const questions = {
       correct: "Megan Fox"
     },
     {
-      image: "images/actors/disha.jpg",
+      image: "images/actors/dishap.jpg",
       options: ["Tara Sutaria","Ananya Panday","Disha Pattani","Huma Qureshi"],
       correct: "Disha Pattani"
     },
     {
       
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
+      image:"images/actors/marchal.jpg",
+      correct:"Michelle Rodriguez",
+      options: ["Devon Aoki","Eva Mendes","Jordana Brewster","Michelle Rodriguez"]
     },
     {
       image:"image/.jpg",
@@ -273,21 +273,7 @@ const questions = {
       correct:"",
       options: ["","","",""]
     },
-    {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
-    },
-    {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
-    },
-    {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
-    },
+  
     
   ],
   
@@ -307,54 +293,54 @@ const questions = {
     correct: "Nicola Tesla"
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/flags/barzani.jpg",
+    correct:"Mala Mustafa Barzani",
+    options: ["Nawsherwan Mustafa","Jalal Talabani","Mala Mustafa Barzani","Idris Barzani"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/flags/bell.jpg",
+    correct:"Alexander Graham Bell",
+    options: ["Ely Whitney","Charles Babbage","Frederick Jones","Alexander Graham Bell"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/flags/carlbenz.jpg",
+    correct:"Carl Benz",
+    options: ["Carl Benz","Rudolf Diesel","John Lambert ","Ettora Bugatti"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/flags/ford.jpg",
+    correct:"Henry Ford",
+    options: ["Karl Rapp","Henry Ford","Charles Franklin Kettering","Gottlieb Daimler"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/flags/glgamesh.jpg",
+    correct:"Glgamesh",
+    options: ["Glgamesh","Hamurabi","Babil","Xasro Jaf I"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/flags/hapsa xan.jpg",
+    correct:"Hapsa Khan",
+    options: ["Sakine Cansız ","Leila Qasim","Hapsa Khan","Xanzadi Neqib"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/flags/Horace Mann.jpg",
+    correct:"Horace Mann",
+    options: ["James Maddison","Woodrow Wilson","Abraham Lincoln","Horace Mann"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/flags/John Pemberton.jpg",
+    correct:"John Pemberton",
+    options: ["Caleb Bradham","John Pemberton","Charles Leiper Grigg"," Norman Joseph"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/flags/lakshmiba.jpg",
+    correct:"Lakshmiba",
+    options: ["Mirabai","Lakshmiba","Indira","Annandamay"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/flags/peter.jpg",
+    correct:"Peter The Great",
+    options: ["Alexxander The Great","Peter The Great","Napelion","Julius Caesar"]
   },
   {
     image:"image/.jpg",
@@ -681,3 +667,4 @@ const questions = {
 
 
   export default questions;
+ 
