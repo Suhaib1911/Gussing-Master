@@ -196,7 +196,7 @@ const questions = {
   
   
     actor: [{
-      image: "images/actors/Natalie Dormer .jpeg",
+      image: "images/actors/natalia.jpg",
       options: ["Natalie Dormer", "Anne Hathaway", "Natalie Safin", "Saoirse Ronan"],
       correct: "Natalie Dormer"
     },
@@ -212,8 +212,8 @@ const questions = {
     },
     {
       image: "images/actors/natasha.jpg",
-      options: ["Julia Roberts","Emma Watson","Natasha Romanoff","Akiko Iwase"],
-      correct: "Natasha Romanoff"
+      options: ["Julia Roberts","Emma Watson","Scarlett Johansson","Akiko Iwase"],
+      correct: "Scarlett Johansson"
     },
     {
       image: "images/actors/peaky.jpeg",
@@ -233,7 +233,7 @@ const questions = {
       correct: "Amir Khan"
     },
     {
-      image: "images/actors/Sandra.jpg",
+      image: "images/actors/sandra.jpg",
       options: ["Nicola Kidman","Sandra Bullock","Kate Winslet","Charlize Theron"],
       correct: "Sandra Bullock"
     },
@@ -243,15 +243,15 @@ const questions = {
       correct: "Megan Fox"
     },
     {
-      image: "images/actors/disha.jpg",
+      image: "images/actors/dishap.jpg",
       options: ["Tara Sutaria","Ananya Panday","Disha Pattani","Huma Qureshi"],
       correct: "Disha Pattani"
     },
     {
       
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
+      image:"images/actors/marchal.jpg",
+      correct:"Michelle Rodriguez",
+      options: ["Devon Aoki","Eva Mendes","Jordana Brewster","Michelle Rodriguez"]
     },
     {
       image:"image/.jpg",
@@ -273,21 +273,7 @@ const questions = {
       correct:"",
       options: ["","","",""]
     },
-    {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
-    },
-    {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
-    },
-    {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
-    },
+  
     
   ],
   
