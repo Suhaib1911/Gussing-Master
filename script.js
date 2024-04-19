@@ -26,6 +26,8 @@ document.addEventListener("DOMContentLoaded", () => {
     startQuiz(category);
   }
 });
+
+
 const imageContainer = document.getElementById('images');
 const answerContainer = document.getElementById('answer-btn');
 const timeContainer=document.getElementById("timer");
@@ -53,15 +55,16 @@ function nextQuestion() {
  clearInterval(timerStart);
   userSelect=false;
   shuffleNext=shuffleQuestions;
-  showQuestion(shuffleNext[currentQuestionIndex]);
   timerStart=setInterval(timeCounter,1000)
 
-  if (currentQuestionIndex === 9) {
+  if (currentQuestionIndex == 2) {
     clearInterval(timerStart);
-    result();  
+    
+    window.location.href = "result.html?score=" + score;
+  
   } else {
      
-    currentQuestionIndex++; 
+    // currentQuestionIndex++; 
     showQuestion(shuffleNext[currentQuestionIndex]);
   } 
  
@@ -169,10 +172,10 @@ function selectAnsweTimeOut(){
 
 }
 function result(){
-  const scoreDisplay=document.getElementById("score");
-   if (scoreDisplay) {
-     window.location.href="result.html"
-    scoreDisplay.textContent = score; 
-   
-  } 
+  clearInterval(timerStart); 
+  const scoreDisplay = document.getElementById("scoreDisplay");
+  if (scoreDisplay) { // Check if scoreDisplay element exists on the result.html page
+    scoreDisplay.textContent = "Your Score: " + score;
+  }
+ 
 }
