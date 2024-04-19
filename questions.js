@@ -307,54 +307,54 @@ const questions = {
     correct: "Nicola Tesla"
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/flags/barzani.jpg",
+    correct:"Mala Mustafa Barzani",
+    options: ["Nawsherwan Mustafa","Jalal Talabani","Mala Mustafa Barzani","Idris Barzani"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/flags/bell.jpg",
+    correct:"Alexander Graham Bell",
+    options: ["Ely Whitney","Charles Babbage","Frederick Jones","Alexander Graham Bell"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/flags/carlbenz.jpg",
+    correct:"Carl Benz",
+    options: ["Carl Benz","Rudolf Diesel","John Lambert ","Ettora Bugatti"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/flags/ford.jpg",
+    correct:"Henry Ford",
+    options: ["Karl Rapp","Henry Ford","Charles Franklin Kettering","Gottlieb Daimler"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/flags/glgamesh.jpg",
+    correct:"Glgamesh",
+    options: ["Glgamesh","Hamurabi","Babil","Xasro Jaf I"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/flags/hapsa xan.jpg",
+    correct:"Hapsa Khan",
+    options: ["Sakine Cansız ","Leila Qasim","Hapsa Khan","Xanzadi Neqib"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/flags/Horace Mann.jpg",
+    correct:"Horace Mann",
+    options: ["James Maddison","Woodrow Wilson","Abraham Lincoln","Horace Mann"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/flags/John Pemberton.jpg",
+    correct:"John Pemberton",
+    options: ["Caleb Bradham","John Pemberton","Charles Leiper Grigg"," Norman Joseph"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/flags/lakshmiba.jpg",
+    correct:"Lakshmiba",
+    options: ["Mirabai","Lakshmiba","Indira","Annandamay"]
   },
   {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
+    image:"images/flags/peter.jpg",
+    correct:"Peter The Great",
+    options: ["Alexxander The Great","Peter The Great","Napelion","Julius Caesar"]
   },
   {
     image:"image/.jpg",
@@ -681,3 +681,4 @@ const questions = {
 
 
   export default questions;
+ 
