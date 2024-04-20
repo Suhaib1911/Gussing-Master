@@ -25,8 +25,8 @@ body{
  .rectangle{
 
     background-color: rgba(9, 31, 28, 1);
-    border: 3px solid rgba(52, 255, 231, 1);
-    border-radius: 5px;
+    border: 8px solid rgba(52, 255, 231, 1);
+    border-radius: 8px;
    min-width: 65%;
    height: 600px;
   padding: 30px 40px ;
@@ -45,15 +45,21 @@ body{
     color: rgba(33, 243, 218, 1);
 }
 
+.rectangle.singer span,.rectangle.football span, .rectangle.HistoricalFigures span {
+    color:  rgba(255, 0, 153, 1);
+  }
 
 .rectangle.singer {
-  background-color: blue;
+background-color:  rgb(49, 12, 34);
+  border: 8px solid rgba(255, 0, 153, 1);
 }
 
 .rectangle.football {
-  background-color: green;
+  background-color:  rgb(49, 12, 34);
+  border: 8px solid rgba(255, 0, 153, 1);
 }
 
-.historical {
-  background-color: red;
+.rectangle.HistoricalFigures {
+  background-color:  rgb(49, 12, 34);
+  border: 8px solid rgba(255, 0, 153, 1);
 }

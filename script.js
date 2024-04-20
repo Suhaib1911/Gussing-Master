@@ -50,7 +50,8 @@ function startQuiz(category) {
   nextQuestion();
 }
 
-function nextQuestion() {  
+function nextQuestion() { 
+ 
  time=10;
  clearInterval(timerStart);
   userSelect=false;
@@ -59,13 +60,11 @@ function nextQuestion() {
 
   if (currentQuestionIndex === 2) {
     clearInterval(timerStart);
-    console.log("Reached redirection point, score: ", score);
-window.location.href =  "result.html?score=" + score;
-console.log("Redirection should have happened");
+    console.log("Category before redirection:", currentCategory);
+    window.location.href = "result.html?score=" + score + "&category=" + currentCategory;
+
   
   } else {
-     
-    // currentQuestionIndex++; 
     showQuestion(shuffleNext[currentQuestionIndex]);
   } 
  
@@ -76,9 +75,10 @@ function showQuestion(question) {
 
   imageContainer.src = question.image;
 
+  const shuffledOptions = shuffleArray(question.options);
 
   answerContainer.innerHTML = ''; 
-  question.options.forEach(option => {
+ shuffledOptions.forEach(option => {
     const button = document.createElement('button');
     button.innerText = option;
     button.classList.add('button');
@@ -91,6 +91,14 @@ function showQuestion(question) {
     button.addEventListener('click', selectAnswer);
     answerContainer.appendChild(button);
   });
+ 
+}
+function shuffleArray(array) {
+  for (let i = array.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [array[i], array[j]] = [array[j], array[i]];
+  }
+  return array;
 }
 
 function resetState() {
@@ -173,27 +181,30 @@ function selectAnsweTimeOut(){
 
 }
 function result() {
-  clearInterval(timerStart); // Stop the timer just in case
+  clearInterval(timerStart); 
+
   const urlParams = new URLSearchParams(window.location.search); 
   const score = urlParams.get('score');
-
-  console.log("Score from URL:", score); 
+  const category = urlParams.get('category');
 
   const scoreDisplay = document.getElementById("scoreDisplay");
   if (scoreDisplay && score) { 
-    scoreDisplay.textContent = "Your Score: " + score;
+    scoreDisplay.textContent =  + score;
   }
 
-  // Change rectangle color and border based on category
-  const category = urlParams.get('type');
-  const resultRectangle = document.getElementById('rectangle');
-  if (resultRectangle) {
-    console.log(category)
-    resultRectangle.classList.add(category); // Add the category class to the rectangle if it exists
-  }
+  // Category-Specific Logic
+  document.addEventListener('DOMContentLoaded', () => { 
+    const resultRectangle = document.querySelector('.rectangle');
+    if (resultRectangle) {
+      resultRectangle.classList.add(category); // Add the category class to the rectangle
+    }
+  });
 }
 
-result(); // Call the result function after defining it
+
+result();
+
+
 
  
   
