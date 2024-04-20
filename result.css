@@ -44,3 +44,16 @@ body{
 
     color: rgba(33, 243, 218, 1);
 }
+
+
+.singer {
+  background-color: blue;
+}
+
+.football {
+  background-color: green;
+}
+
+.historical {
+  background-color: red;
+}

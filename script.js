@@ -57,7 +57,7 @@ function nextQuestion() {
   shuffleNext=shuffleQuestions;
   timerStart=setInterval(timeCounter,1000)
 
-  if (currentQuestionIndex === 9) {
+  if (currentQuestionIndex === 2) {
     clearInterval(timerStart);
     console.log("Reached redirection point, score: ", score);
 window.location.href =  "result.html?score=" + score;

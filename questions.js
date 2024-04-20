@@ -73,7 +73,7 @@ const questions = {
                             {
                               image: "images/football/doku.jpg",
                                 options: ["Kimmich", "Doku", "Mahamadou Susoho", "Romelu Lukaku"],
-                                correct: "De Ligt",
+                                correct: "Doku",
                               }, 
                               {
                                 image: "images/football/garnacho.jpg",
