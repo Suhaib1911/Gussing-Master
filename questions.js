@@ -254,26 +254,15 @@ const questions = {
       options: ["Devon Aoki","Eva Mendes","Jordana Brewster","Michelle Rodriguez"]
     },
     {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
+      image:"images/actors/rick grims.jpg",
+      correct:"Rick Grims",
+      options: ["Negan","Carl Grims","Rick Grims","Daryl Dixon"]
     },
     {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
+      image:"images/actors/max.jpg",
+      correct:"Benny Fazio",
+      options: ["Benny Fazio","James Gandolfini","Michael Imperioli","Robert Funori"]
     },
-    {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
-    },
-    {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
-    },
-  
     
   ],
   
@@ -342,26 +331,7 @@ const questions = {
     correct:"Peter The Great",
     options: ["Alexxander The Great","Peter The Great","Napelion","Julius Caesar"]
   },
-  {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
-  },
-  {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
-  },
-  {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
-  },
-  {
-    image:"image/.jpg",
-    correct:"",
-    options: ["","","",""]
-  },
+
   
   ],
   
@@ -550,115 +520,77 @@ const questions = {
       correct: "Ellie Williams"
     },
     {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
+      image:"images/videoGame/yuna.jpg",
+      correct:"Yuna",
+      options: ["Celes Chere","Yuna","Chan Li","Tyro"]
     },
     {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
+      image:"images/videoGame/chloe.jpg",
+      correct:"Chloe Price",
+      options: ["Ana Louv","Maxine Caulfi","Rachel Amber","Chloe Price"]
     },
     {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
+      image:"images/videoGame/chun li.jpg",
+      correct:"Chun Li",
+      options: ["Chun Li","Menat","Zeku","Karin Li"]
     },
     {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
+      image:"images/videoGame/argon.jpg",
+      correct:"Aragorn",
+      options: ["Boromir","Aragorn","Frodo","Gandalf"]
     },
     {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
+      image:"images/videoGame/ela.jpg",
+      correct:"Ela",
+      options: ["Ela","Ash","Zofiya","Mira"]
     },
     {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
+      image:"images/videoGame/elena fisher.jpg",
+      correct:"Elena Fisher",
+      options: ["Nadine Ross","Elena Fisher","Marisa Chase","Eddy Raja"]
     },
     {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
+      image:"images/videoGame/gost.jpg",
+      correct:"Jin Sakai",
+      options: ["Kenji","Khan","Lord Samurai","Jin Sakai"]
     },
     {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
+      image:"images/videoGame/horizon.jpg",
+      correct:"Horizon",
+      options: ["Lifline","Horizon","Wraith","Wattson"]
     },
     {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
+      image:"images/videoGame/joel.jpg",
+      correct:"Joel Miller",
+      options: ["Joel Miller","Abby","Tommy Miller","David"]
     },
     {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
+      image:"images/videoGame/laracroft.jpg",
+      correct:"Lara Croft",
+      options: ["Sarah Miller","Maria","Elie Williams","Lara Croft"]
     },
     {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
+      image:"images/videoGame/link.jpg",
+      correct:"Link",
+      options: ["Beedle","Ganon","Link","Princess Zelda"]
     },
     {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
+      image:"images/videoGame/princess peach.jpg",
+      correct:"Princess Peach",
+      options: ["Josha","Princess Belari","Yona","Princess Peach"]
     },
     {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
+      image:"images/videoGame/ryu hayabusa.jpg",
+      correct:"Ryu Hayabusa",
+      options: ["Ryu Hayabusa","Rachel","Vigoor Emperor","Doku"]
     },
     {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
+      image:"images/videoGame/steve.jpg",
+      correct:"Steve",
+      options: ["Alex","Blaze","Steve","Herobrine"]
     },
-    {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
-    },
-    {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
-    },
-    {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
-    },
-    {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
-    },
-    {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
-    },
-    {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
-    },
-    {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
-    },
-    {
-      image:"image/.jpg",
-      correct:"",
-      options: ["","","",""]
-    },
+
+    
   ]
     
   
