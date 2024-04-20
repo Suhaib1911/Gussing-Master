@@ -28,11 +28,19 @@ body{
     border: 3px solid rgba(52, 255, 231, 1);
     border-radius: 5px;
    min-width: 65%;
-   height: 540px;
+   height: 600px;
   padding: 30px 40px ;
      
 }
 .scoreDisplay{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+   justify-content: center;
     color: white;
-    font-size: 34px;
+    font-size: 60px;
+}
+.rectangle span{
+
+    color: rgba(33, 243, 218, 1);
 }

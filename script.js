@@ -57,10 +57,11 @@ function nextQuestion() {
   shuffleNext=shuffleQuestions;
   timerStart=setInterval(timeCounter,1000)
 
-  if (currentQuestionIndex == 2) {
+  if (currentQuestionIndex === 9) {
     clearInterval(timerStart);
-    
-    window.location.href = "result.html?score=" + score;
+    console.log("Reached redirection point, score: ", score);
+window.location.href =  "result.html?score=" + score;
+console.log("Redirection should have happened");
   
   } else {
      
@@ -172,10 +173,17 @@ function selectAnsweTimeOut(){
 
 }
 function result(){
+  console.log("Result function running");
   clearInterval(timerStart); 
+  const urlParams = new URLSearchParams(window.location.search); 
+  const score = urlParams.get('score');
+
+  console.log("Score from URL:", score); 
+
   const scoreDisplay = document.getElementById("scoreDisplay");
-  if (scoreDisplay) { // Check if scoreDisplay element exists on the result.html page
-    scoreDisplay.textContent = "Your Score: " + score;
+  if (scoreDisplay && score) { 
+    scoreDisplay.textContent = "" + score;
+  } 
   }
  
-}
+  result();
