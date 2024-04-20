@@ -46,11 +46,11 @@ body{
 }
 
 
-.singer {
+.rectangle.singer {
   background-color: blue;
 }
 
-.football {
+.rectangle.football {
   background-color: green;
 }
 

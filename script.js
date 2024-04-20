@@ -172,9 +172,8 @@ function selectAnsweTimeOut(){
   
 
 }
-function result(){
-  console.log("Result function running");
-  clearInterval(timerStart); 
+function result() {
+  clearInterval(timerStart); // Stop the timer just in case
   const urlParams = new URLSearchParams(window.location.search); 
   const score = urlParams.get('score');
 
@@ -182,8 +181,19 @@ function result(){
 
   const scoreDisplay = document.getElementById("scoreDisplay");
   if (scoreDisplay && score) { 
-    scoreDisplay.textContent = "" + score;
-  } 
+    scoreDisplay.textContent = "Your Score: " + score;
   }
+
+  // Change rectangle color and border based on category
+  const category = urlParams.get('type');
+  const resultRectangle = document.getElementById('rectangle');
+  if (resultRectangle) {
+    console.log(category)
+    resultRectangle.classList.add(category); // Add the category class to the rectangle if it exists
+  }
+}
+
+result(); // Call the result function after defining it
+
  
-  result();
+  
