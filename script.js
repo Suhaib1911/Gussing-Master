@@ -196,9 +196,39 @@ function result() {
   document.addEventListener('DOMContentLoaded', () => { 
     const resultRectangle = document.querySelector('.rectangle');
     if (resultRectangle) {
-      resultRectangle.classList.add(category); // Add the category class to the rectangle
+      resultRectangle.classList.add(category); 
     }
   });
+
+
+  let message = "";
+  if (score === 10) {
+    message = "So what? You want a standing ovation now?";
+  } else if (score >= 5 && score <= 9) {
+    message = "I wish I was lucky like you.";
+  } else if (score >= 2 && score <= 4) {
+    message = "Want a tip? Choose the correct answer.";
+  } else if (score >= 0 && score <= 1) {
+    message = "Tell your brain cells to work harder next time.";
+  } else {
+    message = "Keep trying! Success is just around the corner.";
+  }
+
+  const messageDisplay = document.getElementById("messageDisplay");
+  if (messageDisplay) { 
+    messageDisplay.textContent = message;
+  }
+
+
+const playAgainBtn=document.getElementById('playAgain');
+
+if(playAgainBtn){
+  playAgainBtn.addEventListener('click',function(){
+
+    window.location.href=`home.html`;
+  })
+}
+
 }
 
 

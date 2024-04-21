@@ -22,9 +22,17 @@ body{
     justify-content: center;
     align-items: center;
 }
+#container{
 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
  .rectangle{
-
+  display: flex;
+  justify-content: center;
+  align-items: center;
+flex-direction: column;
     background-color: rgba(9, 31, 28, 1);
     border: 8px solid rgba(52, 255, 231, 1);
     border-radius: 8px;
@@ -32,6 +40,11 @@ body{
    height: 600px;
   padding: 30px 40px ;
      
+}
+.rectangle >*{
+  color: white;
+  font-size: 60px;
+  padding: 65px 30px;
 }
 .scoreDisplay{
     display: flex;
@@ -64,3 +77,18 @@ background-color:  rgb(49, 12, 34);
   background-color:  rgb(49, 12, 34);
   border: 8px solid rgba(255, 0, 153, 1);
 }
+
+#playAgain {
+  padding: 15px 15px ;
+  border-radius: 10px;
+  background-color: rgba(33, 243, 218, 1);
+  color: rgba(9, 31, 28, 1);
+  
+
+}
+
+#icon svg{
+  height: 50px;
+  width: 50px;
+}
+
