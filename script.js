@@ -195,10 +195,13 @@ function result() {
   // Category-Specific Logic
   document.addEventListener('DOMContentLoaded', () => { 
     const resultRectangle = document.querySelector('.rectangle');
+     const againBtn = document.querySelector('.playAgain');
     if (resultRectangle) {
-      resultRectangle.classList.add(category); 
+      resultRectangle.classList.add(category);
+       againBtn.classList.add(category);
     }
   });
+  
 
 
   let message = "";

@@ -45,6 +45,7 @@ flex-direction: column;
   color: white;
   font-size: 60px;
   padding: 65px 30px;
+  border: none;
 }
 .scoreDisplay{
     display: flex;
@@ -78,7 +79,7 @@ background-color:  rgb(49, 12, 34);
   border: 8px solid rgba(255, 0, 153, 1);
 }
 
-#playAgain {
+.playAgain {
   padding: 15px 15px ;
   border-radius: 10px;
   background-color: rgba(33, 243, 218, 1);
@@ -86,9 +87,20 @@ background-color:  rgb(49, 12, 34);
   
 
 }
+.playAgain.HistoricalFigures,.playAgain.singer ,
+.football .playAgain   {
+  padding: 15px 15px ;
+  border-radius: 10px;
+  background-color: rgba(255, 0, 153, 1);
+  color: rgb(23, 4, 15);
+  
+
+}
+
 
 #icon svg{
   height: 50px;
   width: 50px;
+  color: blue;
 }
 
