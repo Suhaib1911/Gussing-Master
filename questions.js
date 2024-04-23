@@ -84,7 +84,7 @@ const questions = {
                                   image: "images/football/de_bruyne.jpg",
                                   options: ["Kevin De Bruyne", "AMne", "Raheem Sterling", "Walker"],
                                   correct: "Kevin De Bruyne",
-                                }
+                                },
                                 {
                                   image: "images/football/firmino.jpg",
                                   options: ["Roberto Firmino", "Mohamed Salah", "Sadio Mané", "Virgil van Dijk"],
