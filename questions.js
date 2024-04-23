@@ -1,12 +1,12 @@
 const questions = {
     football: [
       {
-        image: "images/football/sergio ramos.jpeg",
+        image: "images/football/ramos.jpg",
         options: ["Franz Beckenbauer", "Sergio Ramos", "Neymar Jr", "David Silva"],
         correct: "Sergio Ramos",
       },
    {
-        image: "images/football/Luis Figo.jpeg",
+        image: "images/football/figo.jpg",
         options: ["Luis Figo", "Robert Dinro", "Kaka", "Neymar Jr"],
         correct: "Luis Figo",
       },
@@ -172,7 +172,7 @@ const questions = {
                                   correct: "Garrincha",
                                 },
                                 {
-                                  image: "images/football/puskas.jpg",
+                                  image: "images/football/Ferenc Puskás.jpg",
                                   options: ["Ferenc Puskás", "Eder Bebe", "Luis Figo", "Quaresma"],
                                   correct: "Ferenc Puskás",
                                 },
@@ -246,11 +246,7 @@ const questions = {
                                   options: ["Pulisic", "Chukweze", "Ward-Prowse", "Leao"],
                                   correct: "Leao",
                                 },
-                                {
-                                  image: "images/football/cubarsi.jpg",
-                                  options: ["Cubarsi", "Lopez", "Fati", "Hector"],
-                                  correct: "Cubarsi",
-                                },
+                        
                                 {
                                   image: "images/football/fort.jpg",
                                   options: ["Balde", "Fort", "Camavinga", "Kudus"],
@@ -270,6 +266,21 @@ const questions = {
                                   image: "images/football/jesus.jpg",
                                   options: ["Trrosard", "Gabriel Jesus", "Payet", "Gabriel Martineli"],
                                   correct: "Gabriel Jesus",
+                                },
+                                {
+                                  image: "images/football/deleali.jpg",
+                                  options: ["Dele Ali", "Eriksen", "Richarleson", "Immobeli"],
+                                  correct: "Dele Ali",
+                                },
+                                {
+                                  image: "images/football/belotti.jpg",
+                                  options: ["Dybala", "Belotti", "Calabria", "Spinzzola"],
+                                  correct: "Belotti",
+                                },
+                                {
+                                  image: "images/football/mudryk.jpg",
+                                  options: ["Callagher", "Enzo", "Mudryk", "Rice"],
+                                  correct: "Mudryk",
                                 },
                                 
                                 
