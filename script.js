@@ -11,10 +11,12 @@ document.addEventListener("DOMContentLoaded", () => {
      window.location.href = `BlueQuestions.html?type=${category}`; 
       }
     });
-      if (window.location.pathname.includes("result.html")) {
+  });
+
+  // Check if the current page is result.html
+  if (window.location.pathname.includes("result.html")) {
     result();
   }
-  });
 
   const urlParams = new URLSearchParams(window.location.search);
   const category = urlParams.get('type');
@@ -22,7 +24,6 @@ document.addEventListener("DOMContentLoaded", () => {
     startQuiz(category);
   }
 });
-
 
 const imageContainer = document.getElementById('images');
 const answerContainer = document.getElementById('answer-btn');
@@ -37,8 +38,7 @@ let currentCategory = null;
 let shuffleQuestions, currentQuestionIndex ,shuffleNext;
 
 function startQuiz(category) {
-
- currentCategory = category;
+  currentCategory = category;
   currentQuestionIndex = 0;
   score = 0;
   shuffleQuestions = questions[category].sort(() => Math.random() - .5);
@@ -47,23 +47,18 @@ function startQuiz(category) {
 }
 
 function nextQuestion() { 
- 
- time=10;
- clearInterval(timerStart);
+  time=10;
+  clearInterval(timerStart);
   userSelect=false;
   shuffleNext=shuffleQuestions;
   timerStart=setInterval(timeCounter,1000)
 
-  if (currentQuestionIndex === 10) {
+  if (currentQuestionIndex == 10) {
     clearInterval(timerStart);
-    console.log("Category before redirection:", currentCategory);
     window.location.href = "result.html?score=" + score + "&category=" + currentCategory;
-
-  
   } else {
     showQuestion(shuffleNext[currentQuestionIndex]);
   } 
- 
 }
 
 function showQuestion(question) {
@@ -74,21 +69,19 @@ function showQuestion(question) {
   const shuffledOptions = shuffleArray(question.options);
 
   answerContainer.innerHTML = ''; 
- shuffledOptions.forEach(option => {
+  shuffledOptions.forEach(option => {
     const button = document.createElement('button');
     button.innerText = option;
     button.classList.add('button');
 
-
     if (option == question.correct) {
-    button.dataset.correct = true; 
-    
+      button.dataset.correct = true; 
     }
     button.addEventListener('click', selectAnswer);
     answerContainer.appendChild(button);
   });
- 
 }
+
 function shuffleArray(array) {
   for (let i = array.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
@@ -100,51 +93,47 @@ function shuffleArray(array) {
 function resetState() {
   while (answerContainer.firstChild) {
     answerContainer.removeChild(answerContainer.firstChild);
-
   }
-
 }
 
 function selectAnswer(e) {
-
   userSelect=true;
   const selectButton = e.target;
   const correct = selectButton.dataset.correct ;
- selectButton.classList.add('selected-border');
+  selectButton.classList.add('selected-border');
   setStutus(document.body, correct);
 
   const allButtons=document.querySelectorAll('button');
 
-allButtons.forEach(button=>{
-  button.disabled=true;
-  button.style.pointerEvents='none';
-});
+  allButtons.forEach(button=>{
+    button.disabled=true;
+    button.style.pointerEvents='none';
+  });
 
-    Array.from(answerContainer.children).forEach(button => {
-      setStutus(button, button.dataset.correct)
-    })
+  Array.from(answerContainer.children).forEach(button => {
+    setStutus(button, button.dataset.correct)
+  })
 
-    if(correct ){
-score++;
-currentQuestionIndex++;
-if (currentQuestionIndex>=10) {
-  clearInterval(timerStart)}
+  if(correct ){
+    score++;
+    currentQuestionIndex++;
+    if (currentQuestionIndex>9) {
+      clearInterval(timerStart)}
+    else{
+      setTimeout(()=>{
+        nextQuestion(); },1500)
+      console.log(score)
+    }
+  }
   else{
- setTimeout(()=>{
- nextQuestion(); },1500)
-console.log(score)
- }
-
- }
-else{
-  currentQuestionIndex++;
-   setTimeout(()=>{
- nextQuestion(); },1500)
+    currentQuestionIndex++;
+    setTimeout(()=>{
+      nextQuestion(); },1500)
+  }
 }
 
-}
 function setStutus(element, correct) {
- clearStutus(element)
+  clearStutus(element)
   if (correct) {
     element.classList.add('correct')
   }
@@ -152,30 +141,30 @@ function setStutus(element, correct) {
     element.classList.add('wrong');
   }
 }
+
 function clearStutus(element) {
   element.classList.remove('correct');
   element.classList.remove('wrong');
 } 
+
 function timeCounter(){
-time--;
+  time--;
 
-timeContainer.innerHTML=time; 
+  timeContainer.innerHTML=time; 
 
-if (time <= 0 && !userSelect) {
-
-  selectAnsweTimeOut();
+  if (time <= 0 && !userSelect) {
+    selectAnsweTimeOut();
+  }
 }
-}
+
 function selectAnsweTimeOut(){
   clearInterval(timerStart);
   setTimeout(() => {
     currentQuestionIndex++;
     nextQuestion();
-    
   },0 );
-  
-
 }
+
 function result() {
   clearInterval(timerStart); 
 
@@ -185,20 +174,17 @@ function result() {
 
   const scoreDisplay = document.getElementById("scoreDisplay");
   if (scoreDisplay && score) { 
-    scoreDisplay.textContent =  + score;
+    scoreDisplay.textContent = score;
   }
 
-  // Category-Specific Logic
   document.addEventListener('DOMContentLoaded', () => { 
     const resultRectangle = document.querySelector('.rectangle');
-     const againBtn = document.querySelector('.playAgain');
+    const againBtn = document.querySelector('.playAgain');
     if (resultRectangle) {
       resultRectangle.classList.add(category);
-       againBtn.classList.add(category);
+      againBtn.classList.add(category);
     }
   });
-  
-
 
   let message = "";
   if (score === 10) {
@@ -218,22 +204,11 @@ function result() {
     messageDisplay.textContent = message;
   }
 
+  const playAgainBtn=document.getElementById('playAgain');
 
-const playAgainBtn=document.getElementById('playAgain');
-
-if(playAgainBtn){
-  playAgainBtn.addEventListener('click',function(){
-
-    window.location.href=`home.html`;
-  })
+  if(playAgainBtn){
+    playAgainBtn.addEventListener('click', function(){
+      window.location.href = `home.html`;
+    });
+  }
 }
-
-}
-
-
-result();
-
-
-
- 
-  
