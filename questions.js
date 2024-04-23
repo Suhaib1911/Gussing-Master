@@ -416,6 +416,192 @@ const questions = {
       correct:"Central Cee",
       options: ["Eminem","Central Cee","Bizzey","Zymba"]
     },
+    // start here tommorow
+    {
+      image: "images/singer/adele.jpg",
+      correct: "Adele",
+      options: ["Adele", "Justin Bieber", "Rihanna", "Katy Perry"]
+  },
+  {
+      image: "images/singer/drake.jpg",
+      correct: "Drake",
+      options: ["Drake", "Kendrick Lamar", "Post Malone", "The Weeknd"]
+  },
+  {
+      image: "images/singer/beyonce.jpg",
+      correct: "Beyoncé",
+      options: ["Beyoncé", "Ariana Grande", "Nicki Minaj", "Cardi B"]
+  },
+  {
+    image: "images/singer/kendricklamar.jpg",
+    correct: "Kendrick Lamar",
+    options: ["Kendrick Lamar", "Drake", "J. Cole", "Travis Scott"]
+},
+{
+  image: "images/singer/lovochkin.jpg",
+  correct: "Loboda",
+  options: ["Loboda", "Maks Barskih", "Emin", "Nyusha"]
+},
+{
+  image: "images/singer/maksbarskih.jpg",
+  correct: "Maks Barskih",
+  options: ["Maks Barskih", "LOBODA", "Emin", "Nyusha"]
+},
+{
+  image: "images/singer/emin.jpg",
+  correct: "Emin",
+  options: ["Emin", "LOBODA", "Maks Barskih", "Nyusha"]
+},
+{
+  image: "images/singer/nyusha.jpg",
+  correct: "Nyusha",
+  options: ["Nyusha", "LOBODA", "Maks Barskih", "Emin"]
+},
+{
+  image: "images/singer/timati.jpg",
+  correct: "Timati",
+  options: ["Timati", "LOBODA", "Maks Barskih", "Emin"]
+},
+{
+  image: "images/singer/amrdiab.jpg",
+  correct: "Amr Diab",
+  options: ["Amr Diab", "Nancy Ajram", "Elissa", "Tamer Hosny"]
+},
+{
+  image: "images/singer/elissa.jpg",
+  correct: "Elissa",
+  options: ["Elissa", "Nancy Ajram", "Amr Diab", "Tamer Hosny"]
+},
+{
+  image: "images/singer/tamerhosny.jpg",
+  correct: "Tamer Hosny",
+  options: ["Tamer Hosny", "Nancy Ajram", "Amr Diab", "Elissa"]
+},
+{
+  image: "images/singer/hesen.jpg",
+  correct: "Hesen Sherif",
+  options: ["Xelîl Xemgin", "Şivan Perwer", "Hesen Şerîf", "Cahit Berkay"]
+},
+{
+  image: "images/singer/googoosh.jpg",
+  correct: "Googoosh",
+  options: ["Googoosh", "Ebi", "Hayedeh", "Moein"]
+},
+{
+  image: "images/singer/ebi.jpg",
+  correct: "Ebi",
+  options: ["Shadmehr Aghili", "Andy", "Ebi", "Leila Forouhar"]
+},
+{
+  image: "images/singer/hayedeh.jpg",
+  correct: "Hayedeh",
+  options: ["Mohsen Namjoo", "Hayedeh", "Shahram Nazeri", "Shohreh Solati"]
+},
+{
+  image: "images/singer/mohsenyeganeh.jpg",
+  correct: "Mohsen Yeganeh",
+  options: ["Mohsen Yeganeh", "Hooman", "Arash", "Shadmehr Aghili"]
+},
+{
+  image: "images/singer/havalibrahim.jpg",
+  correct: "Haval Ibrahim",
+  options: ["Haval Ibrahim", "Shahram Nazeri", "Zeynep Bastık", "Hozan Diyar"]
+},
+{
+  image: "images/singer/rojin.jpg",
+  correct: "Rojin",
+  options: ["Rojin", "Zara", "Dilsa", "Şivan Perwer"]
+},
+{
+  image: "images/singer/hozandiyar.jpg",
+  correct: "Hozan Diyar",
+  options: ["Hozan Diyar", "Dilber", "Mico", "Şeyda Perîşan"]
+},
+{
+  image: "images/singer/enriqueiglesias.jpg",
+  correct: "Enrique Iglesias",
+  options: ["Enrique Iglesias", "Ricky Martin", "Shakira", "Maluma"]
+},
+{
+  image: "images/singer/alejandrosanz.jpg",
+  correct: "Alejandro Sanz",
+  options: ["Alejandro Sanz", "Luis Fonsi", "Pablo Alborán", "Juanes"]
+},
+{
+  image: "images/singer/rosalia.jpg",
+  correct: "Rosalía",
+  options: ["Rosalía", "Bad Bunny", "Ozuna", "J Balvin"]
+},
+{
+  image: "images/singer/pabloalboran.jpg",
+  correct: "Pablo Alborán",
+  options: ["Pablo Alborán", "Alejandro Sanz", "David Bisbal", "Luis Fonsi"]
+},
+{
+  image: "images/singer/andrearossi.jpg",
+  correct: "Andrea Bocelli",
+  options: ["Andrea Bocelli", "Eros Ramazzotti", "Laura Pausini", "Giorgia"]
+},
+{
+  image: "images/singer/ramazzotti.jpg",
+  correct: "Eros Ramazzotti",
+  options: ["Eros Ramazzotti", "Andrea Bocelli", "Zucchero", "Tiziano Ferro"]
+},
+{
+  image: "images/singer/pausini.jpg",
+  correct: "Laura Pausini",
+  options: ["Laura Pausini", "Andrea Bocelli", "Giorgia", "Tiziano Ferro"]
+},
+{
+  image: "images/singer/zucchero.jpg",
+  correct: "Zucchero",
+  options: ["Zucchero", "Eros Ramazzotti", "Laura Pausini", "Andrea Bocelli"]
+},
+{
+  image: "images/singer/ligabue.jpg",
+  correct: "Ligabue",
+  options: ["Ligabue", "Vasco Rossi", "Jovanotti", "Negramaro"]
+},
+{
+  image: "images/singer/sodastereo.jpg",
+  correct: "Soda Stereo",
+  options: ["Soda Stereo", "Gustavo Cerati", "Charly García", "Andrés Calamaro"]
+},
+{
+  image: "images/singer/abelpintos.jpg",
+  correct: "Abel Pintos",
+  options: ["Abel Pintos", "Luis Alberto Spinetta", "Indio Solari", "Andrés Calamaro"]
+},
+{
+  image: "images/singer/charlygarcia.jpg",
+  correct: "Charly García",
+  options: ["Charly García", "Soda Stereo", "Fito Páez", "Luis Alberto Spinetta"]
+},
+{
+  image: "images/singer/edithpiaf.jpg",
+  correct: "Édith Piaf",
+  options: ["Édith Piaf", "Charles Aznavour", "Jacques Brel", "Serge Gainsbourg"]
+},
+{
+  image: "images/singer/charlesaznavour.jpg",
+  correct: "Charles Aznavour",
+  options: ["Charles Aznavour", "Édith Piaf", "Johnny Hallyday", "Patrick Bruel"]
+},
+{
+  image: "images/singer/jacquesbrel.jpg",
+  correct: "Jacques Brel",
+  options: ["Jacques Brel", "Serge Gainsbourg", "Françoise Hardy", "Dalida"]
+},
+{
+  image: "images/singer/stromae.jpg",
+  correct: "Stromae",
+  options: ["Stromae", "Zaz", "Indila", "Christine and the Queens"]
+},
+{
+  image: "images/singer/zaz.jpg",
+  correct: "Zaz",
+  options: ["Zaz", "Stromae", "Louane", "Benjamin Biolay"]
+},
   
   
     ],
