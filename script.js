@@ -39,7 +39,7 @@ let shuffleQuestions, currentQuestionIndex ,shuffleNext;
 
 function startQuiz(category) {
   currentCategory = category;
-  currentQuestionIndex = 0;
+  currentQuestionIndex = 1;
   score = 0;
   shuffleQuestions = questions[category].sort(() => Math.random() - .5);
   timerStart=setInterval(timeCounter,1000)
@@ -47,18 +47,20 @@ function startQuiz(category) {
 }
 
 function nextQuestion() { 
+  console.log('num of questions:',currentQuestionIndex)
   time=10;
   clearInterval(timerStart);
   userSelect=false;
   shuffleNext=shuffleQuestions;
   timerStart=setInterval(timeCounter,1000)
 
-  if (currentQuestionIndex == 10) {
+  if (currentQuestionIndex === 10) {
     clearInterval(timerStart);
     window.location.href = "result.html?score=" + score + "&category=" + currentCategory;
   } else {
     showQuestion(shuffleNext[currentQuestionIndex]);
-  } 
+  }
+ 
 }
 
 function showQuestion(question) {
@@ -194,7 +196,7 @@ function result() {
   } else if (score >= 2 && score <= 4) {
     message = "Want a tip? Choose the correct answer.";
   } else if (score >= 0 && score <= 1) {
-    message = "Tell your brain cells to work harder next time.";
+    message = "Tell your brain cell to work harder next time.";
   } else {
     message = "Keep trying! Success is just around the corner.";
   }
