@@ -1,9 +1,5 @@
 
 import questions from "./questions.js";
-
-
-
-
 document.addEventListener("DOMContentLoaded", () => {
   const startButtons = document.querySelectorAll(".start-btn");
   startButtons.forEach(button => {
