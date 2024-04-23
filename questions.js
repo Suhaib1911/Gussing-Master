@@ -77,12 +77,12 @@ const questions = {
                                 }, 
                                 {
                                   image: "images/football/aguero.jpg",
-                                  options: ["Sergio Agüero", "Rodri", "Raheem Sterling", "Bernardo Silva"],
+                                  options: ["Sergio Agüero", "Rodri", "Sterling", "Bernardo Silva"],
                                   correct: "Sergio Agüero",
                                 },
                                 {
                                   image: "images/football/de_bruyne.jpg",
-                                  options: ["Kevin De Bruyne", "AMne", "Raheem Sterling", "Walker"],
+                                  options: ["Kevin De Bruyne", "Mane", "Raheem Sterling", "Walker"],
                                   correct: "Kevin De Bruyne",
                                 },
                                 {
@@ -112,40 +112,189 @@ const questions = {
                                 },
                                 {
                                   image: "images/football/florian_wirtz.jpg",
-                                  options: ["Cole Palmer", "Florian Wirtz", "Julian Brant", "Kai Havertz"],
+                                  options: ["Callagher", "Florian Wirtz", "Julian Brant", "Emre Can"],
                                   correct: "Florian Wirtz",
                                 },
                                 
                                 {
                                   image: "images/football/grimaldo.jpg",
-                                  options: ["Álex Grimaldo", "Pirlo", "Puyol", "Bojan Krkic"],
+                                  options: ["Álex Grimaldo", "Garnacho", "Semedo", "Angelino"],
                                   correct: "Álex Grimaldo",
                                 },
                                 {
                                   image: "images/football/pirlo.jpg",
-                                  options: ["Álex Grimaldo", "Andrea Pirlo", "Puyol", "Bojan Krkic"],
+                                  options: ["Poul Pogba", "Andrea Pirlo", "Zedan", "Bojan Krkic"],
                                   correct: "Andrea Pirlo",
                                 },
                                 {
                                   image: "images/football/puyol.jpg",
-                                  options: ["Álex Grimaldo", "Pirlo", "Carles Puyol", "Bojan Krkic"],
+                                  options: ["Adrian", "Danilo", "Carles Puyol", "Dani Alves"],
                                   correct: "Carles Puyol",
                                 },
                                 {
                                   image: "images/football/bojan_krkic.jpg",
-                                  options: ["Álex Grimaldo", "Pirlo", "Puyol", "Bojan Krkic"],
+                                  options: ["Messi", "Kaka", "Puyol", "Bojan Krkic"],
                                   correct: "Bojan Krkic",
                                 },
                                 {
                                   image: "images/football/cech.jpg",
-                                  options: ["Grimaldo", "Pirlo", "Puyol", "Čech"],
+                                  options: ["Cassilas", "Navas", "Ochoa", "Čech"],
                                   correct: "Čech",
                                 },
                                 {
                                   image: "images/football/barthez.jpg",
-                                  options: ["Grimaldo", "Pirlo", "Puyol", "Barthez"],
+                                  options: ["Valdez", "Pinto", "Patriucio", "Barthez"],
                                   correct: "Barthez",
                                 },
+                                {
+                                  image: "images/football/vidic.jpg",
+                                  options: ["Nemanja Vidić", "Giorgio Chiellini", "Vincent Kompany", "Sergio Ramos"],
+                                  correct: "Nemanja Vidić",
+                                },
+                                {
+                                  image: "images/football/campbell.jpg",
+                                  options: ["Nemanja", "Matic", "Campell", "Sol Campbell"],
+                                  correct: "Sol Campbell",
+                                },
+                                {
+                                  image: "images/football/nesta.jpg",
+                                  options: ["Alessandro Nesta", "Bonuci", "Vincent Kompany", "Sergio Romario"],
+                                  correct: "Alessandro Nesta",
+                                },
+                                {
+                                  image: "images/football/henry.jpg",
+                                  options: ["Thierry Henry", "jonn Tiera", "Ronaldo Nazario", "Patric Viera"],
+                                  correct: "Thierry Henry",
+                                },
+                                {
+                                  image: "images/football/garrincha.jpg",
+                                  options: ["Garrincha", "Cafu", "Pele", "Van Der Sarr"],
+                                  correct: "Garrincha",
+                                },
+                                {
+                                  image: "images/football/puskas.jpg",
+                                  options: ["Ferenc Puskás", "Eder Bebe", "Luis Figo", "Quaresma"],
+                                  correct: "Ferenc Puskás",
+                                },
+                                {
+                                  image: "images/football/best.jpg",
+                                  options: ["George Best", "Sergino Dest", "Joselu", "Baloteli"],
+                                  correct: "George Best",
+                                },
+                                {
+                                  image: "images/football/carlos_vela.jpg",
+                                  options: ["Carlos Vela", "Lorenzo Insigne", "Mertins", "Lozano"],
+                                  correct: "Carlos Vela",
+                                },
+                                {
+                                  image: "images/football/insigne.jpg",
+                                  options: ["Giroud", "Lorenzo Insigne", "Calejon", "Romarinho"],
+                                  correct: "Lorenzo Insigne",
+                                },
+                                {
+                                  image: "images/football/reece_james.jpg",
+                                  options: ["Caicedo", "Lodi", "Reece James","Love"],
+                                  correct: "Reece James",
+                                },
+                                {
+                                  image: "images/football/alisha_lehmann.jpg",
+                                  options: ["Aitana", "Alex Morgan", "Keer", "Alisha Lehmann"],
+                                  correct: "Alisha Lehmann",
+                                },
+                                {
+                                  image: "images/football/keer.jpg",
+                                  options: ["Keer", "Atina", "Nadine Angerer", "Birgit Prinz"],
+                                  correct: "Keer",
+                                },
+                                {
+                                  image: "images/football/atina.jpg",
+                                  options: ["Keer", "Atina", "Osimen", "Zilienski"],
+                                  correct: "Atina",
+                                },
+                                {
+                                  image: "images/football/osimen.jpg",
+                                  options: ["Fabian Ruiz", "Kudus", "Osimen", "Ihanachou"],
+                                  correct: "Osimen",
+                                },
+                                {
+                                  image: "images/football/zilienski.jpg",
+                                  options: ["Mudryk", "Odegard", "Solanke", "Zilienski"],
+                                  correct: "Zilienski",
+                                },
+                                {
+                                  image: "images/football/xavi_simon.jpg",
+                                  options: ["Nkunko", "Xavi Simon", "Barella", "Balotelli"],
+                                  correct: "Xavi Simon",
+                                },
+                                {
+                                  image: "images/football/barcolla.jpg",
+                                  options: ["Dembele", "Mbappe", "Barcolla", "Payet"],
+                                  correct: "Barcolla",
+                                },
+                                {
+                                  image: "images/football/chiesa.jpg",
+                                  options: ["Federico Chiesa", "Hojland", "Vlahovic", "Simeono"],
+                                  correct: "Federico Chiesa",
+                                },
+                                {
+                                  image: "images/football/david_luiz.jpg",
+                                  options: ["Marcelo", "Tiago Silva", "David Luiz", "Leao"],
+                                  correct: "David Luiz",
+                                },
+                                {
+                                  image: "images/football/leao.jpg",
+                                  options: ["Pulisic", "Chukweze", "Ward-Prowse", "Leao"],
+                                  correct: "Leao",
+                                },
+                                {
+                                  image: "images/football/cubarsi.jpg",
+                                  options: ["Cubarsi", "Lopez", "Fati", "Hector"],
+                                  correct: "Cubarsi",
+                                },
+                                {
+                                  image: "images/football/fort.jpg",
+                                  options: ["Balde", "Fort", "Camavinga", "Kudus"],
+                                  correct: "Fort",
+                                },
+                                {
+                                  image: "images/football/kudus.jpg",
+                                  options: ["Cancelo", "Alonso", "Camavinga", "Mohammed Kudus"],
+                                  correct: "Mohammed Kudus",
+                                },
+                                {
+                                  image: "images/football/isak.jpg",
+                                  options: ["Alexander Isak", "Jesus", "Balotelli", "Chiesa"],
+                                  correct: "Alexander Isak",
+                                },
+                                {
+                                  image: "images/football/jesus.jpg",
+                                  options: ["Trrosard", "Gabriel Jesus", "Payet", "Gabriel Martineli"],
+                                  correct: "Gabriel Jesus",
+                                },
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+
+                                
+                                
+                                
+                                
+                                
 
          
                                 
