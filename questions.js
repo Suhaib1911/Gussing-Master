@@ -1285,7 +1285,6 @@ const questions = {
       correct:"Steve",
       options: ["Alex","Blaze","Steve","Herobrine"]
     },
-    // start here :(
     {
       image: "images/videoGame/Ezio Auditore.jpg",
       correct: "Ezio Auditore",
