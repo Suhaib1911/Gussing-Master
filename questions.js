@@ -1488,13 +1488,9 @@ const questions = {
     {
       image: "images/videoGame/Register - Login Cropped.jpg",
       correct: "Arthur Morgan",
-      options: ["uncle", "Arthur Morgan", "Dutch", "Bill "]
+      options: ["Uncle", "Arthur Morgan", "Dutch", "Bill "]
     },
-    {
-      image: "images/videoGame/Register - Login Cropped.jpg",
-      correct: "Arthur Morgan",
-      options: ["John Marston", "Arthur Morgan", "Dutch", "Dutch van der Linde "]
-    },
+
     {
       image: "images/videoGame/Sadie Adler (1).jpeg",
       correct: "Sadie Adler",
