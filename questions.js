@@ -670,12 +670,220 @@ const questions = {
       correct:"Rick Grims",
       options: ["Negan","Carl Grims","Rick Grims","Daryl Dixon"]
     },
+    //start here
     {
-      image:"images/actors/max.jpg",
-      correct:"Benny Fazio",
-      options: ["Benny Fazio","James Gandolfini","Michael Imperioli","Robert Funori"]
+      image: "images/actors/tom.jpg",
+      options: ["Tom Hanks", "Brad Pitt", "Tom Hardy", "Chris Hemsworth"],
+      correct: "Tom Hanks",
     },
-    
+    {
+      image: "images/actors/margot.jpg",
+      options: ["Margot Robbie", "Charlize Theron", "Gal Gadot", "Emma Watson"],
+      correct: "Margot Robbie",
+    },
+    {
+      image: "images/actors/ryan.jpg",
+      options: ["Ryan Gosling", "Chris Evans", "Chris Pratt", "Ryan Reynolds"],
+      correct: "Ryan Gosling",
+    },
+    {
+      image: "images/actors/meryl.jpg",
+      options: ["Meryl Streep", "Helen Mirren", "Cate Blanchett", "Julianne Moore"],
+      correct: "Meryl Streep",
+    },
+    {
+      image: "images/actors/chris.jpg",
+      options: ["Chris Hemsworth", "Chris Pine", "Chris Evans", "Chris Pratt"],
+      correct: "Chris Hemsworth",
+    },
+    {
+      image: "images/actors/jennifer.jpg",
+      options: ["Jennifer Lawrence", "Emma Stone", "Scarlett Johansson", "Natalie Portman"],
+      correct: "Jennifer Lawrence",
+    },
+    {
+      image: "images/actors/keanu.jpg",
+      options: ["Keanu Reeves", "Tom Cruise", "Brad Pitt", "Johnny Depp"],
+      correct: "Keanu Reeves",
+    },
+    {
+      image: "images/actors/denzel.jpg",
+      options: ["Denzel Washington", "Will Smith", "Samuel L. Jackson", "Morgan Freeman"],
+      correct: "Denzel Washington",
+    },
+    {
+      image: "images/actors/morgan.jpg",
+      options: ["Morgan Freeman", "Samuel L. Jackson", "Denzel Washington", "Will Smith"],
+      correct: "Morgan Freeman",
+    },
+    {
+      image: "images/actors/bruce.jpg",
+      options: ["Bruce Willis", "Arnold Schwarzenegger", "Sylvester Stallone", "Tom Hanks"],
+      correct: "Bruce Willis",
+    },
+    {
+      image: "images/actors/daniel.jpg",
+      options: ["Daniel Craig", "Daniel Radcliffe", "Daniel Day-Lewis", "Daniel Kaluuya"],
+      correct: "Daniel Craig",
+    },
+    {
+      image: "images/actors/gary.jpg",
+      options: ["Gary Oldman", "Anthony Hopkins", "Ian McKellen", "Al Pacino"],
+      correct: "Gary Oldman",
+    },
+    {
+      image: "images/actors/viggo.jpg",
+      options: ["Viggo Mortensen", "Hugh Jackman", "Keanu Reeves", "Liam Neeson"],
+      correct: "Viggo Mortensen",
+    },
+    {
+      image: "images/actors/javier.jpg",
+      options: ["Javier Bardem", "Antonio Banderas", "Gael García Bernal", "Diego Luna"],
+      correct: "Javier Bardem",
+    },
+    {
+      image: "images/actors/michael.jpg",
+      options: ["Michael Fassbender", "Michael Caine", "Michael Keaton", "Michael Douglas"],
+      correct: "Michael Fassbender",
+    },
+    {
+      image: "images/actors/emma.jpg",
+      options: ["Emma Stone", "Emma Watson", "Jennifer Lawrence", "Scarlett Johansson"],
+      correct: "Emma Stone",
+    },
+    {
+      image: "images/actors/robert1.jpg",
+      options: ["Robert Pattinson", "Robert De Niro", "Robert Downey Jr.", "Robert Redford"],
+      correct: "Robert Pattinson",
+    },
+    {
+      image: "images/actors/ranveer.jpg",
+      options: ["Ranveer Singh", "Arjun Kapoor", "Varun Dhawan", "Sidharth Malhotra"],
+      correct: "Ranveer Singh",
+    },
+    {
+      image: "images/actors/shahid.jpg",
+      options: ["Shahid Kapoor", "Ranbir Kapoor", "Varun Dhawan", "Tiger Shroff"],
+      correct: "Shahid Kapoor",
+    },
+    {
+      image: "images/actors/ranbir.jpg",
+      options: ["Ranbir Kapoor", "karina Kapoor", "Varun Dhawan", "Sidharth Malhotra"],
+      correct: "Ranbir Kapoor",
+    },
+    {
+      image: "images/actors/bahman.jpg",
+      options: ["Bahman Ghobadi", "Murat Han", "Seydo Celal", "Nûdem Durak"],
+      correct: "Bahman Ghobadi",
+    },
+   
+    {
+      image: "images/actors/antonio.jpg",
+      options: ["Antonio Banderas", "Javier Bardem", "Penélope Cruz", "Salma Hayek"],
+      correct: "Antonio Banderas",
+    },
+    {
+      image: "images/actors/penelope.jpg",
+      options: ["Penélope Cruz", "Salma Hayek", "Javier Bardem", "Antonio Banderas"],
+      correct: "Penélope Cruz",
+    },
+    {
+      image: "images/actors/soran.jpg",
+      options: ["Hama Dambl", "Soran Ibrahim", "Haji Jadr", "Govar"],
+      correct: "Soran Ibrahim",
+    },
+    //37
+    {
+      image: "images/actors/samuel.jpg",
+      options: ["Samuel L. Jackson", "Denzel Washington", "Morgan Freeman", "Will Smith"],
+      correct: "Samuel L. Jackson",
+    },
+    {
+      image: "images/actors/mark.jpg",
+      options: ["Mark Wahlberg", "Matt Damon", "Ben Affleck", "Tom Cruise"],
+      correct: "Mark Wahlberg",
+    },
+  {
+      image: "images/actors/ryan1.jpg",
+      options: ["Ryan Reynolds", "Chris Evans", "Chris Hemsworth", "Chris Pratt"],
+      correct: "Ryan Reynolds",
+    },
+    {
+      image: "images/actors/.jpg",
+      options: ["Bradley Cooper", "Ryan Gosling", "Matthew McConaughey", "Chris Pratt"],
+      correct: "Bradley Cooper",
+    },
+    {
+      image: "images/actors/kevin.jpg",
+      options: ["Kevin Hart", "Kevin Spacey", "Kevin Costner", "Kevin Bacon"],
+      correct: "Kevin Hart",
+    },
+    {
+      image: "images/actors/robert2.jpg",
+      options: ["Robert De Niro", "Robert Downey Jr.", "Robert Pattinson", "Robert Redford"],
+      correct: "Robert De Niro",
+    },
+    {
+      image: "images/actors/john.jpg",
+      options: ["John Travolta", "Tom Cruise", "Brad Pitt", "Leonardo DiCaprio"],
+      correct: "John Travolta",
+    },
+    {
+      image: "images/actors/mila.jpg",
+      options: ["Mila Kunis", "Emma Stone", "Scarlett Johansson", "Jennifer Lawrence"],
+      correct: "Mila Kunis",
+    },
+    {
+      image: "images/actors/chris2.jpg",
+      options: ["Chris Evans", "Chris Hemsworth", "Chris Pratt", "Chris Pine"],
+      correct: "Chris Evans",
+    },
+    {
+      image: "images/actors/hugh.jpg",
+      options: ["Hugh Jackman", "Bradley Cooper", "Chris Hemsworth", "Matthew McConaughey"],
+      correct: "Hugh Jackman",
+    },
+    {
+      image: "images/actors/lagertha.jpg",
+      options: ["Katheryn Winnick", "Travis Fimmel", "Alexander Ludwig", "Clive Standen"],
+      correct: "Katheryn Winnick",
+    },
+    {
+      image: "images/actors/karen.jpg",
+      options: ["Karen Gillan", "Dwayne Johnson", "Jack Black", "Kevin Hart"],
+      correct: "Karen Gillan",
+    },
+    {
+      image: "images/actors/jason.jpg",
+      options: ["Jason Momoa", "Henry Cavill", "Gal Gadot", "Ben Affleck"],
+      correct: "Jason Momoa",
+    },
+    {
+      image: "images/actors/park-bo-gum.jpg",
+      options: ["Park Bo-gum", "Ji Chang-wook", "Lee Jong-suk", "Lee Min-ho"],
+      correct: "Park Bo-gum",
+    },
+  
+    {
+      image: "images/actors/tuba.jpg",
+      options: ["Tuba Büyüküstün", "Beren Saat", "Hazal Kaya", "Bergüzar Korel"],
+      correct: "Tuba Büyüküstün",
+    },
+    {
+      image: "images/actors/baris.jpg",
+      options: ["Barış Arduç", "Çağatay Ulusoy", "Engin Altan Düzyatan", "Kıvanç Tatlıtuğ"],
+      correct: "Barış Arduç",
+    },
+    {
+      image: "images/actors/amir.jpg",
+      options: ["Amir Aghaei", "Reza Kianian", "Hamed Behdad", "Nasser Malek Motiee"],
+      correct: "Amir Aghaei",
+    },
+    {
+      image: "images/actors/navid.jpg",
+      options: ["Navid Mohammadzadeh", "Shahab Hosseini", "Parsa Pirouzfar", "Amin Hayai"],
+      correct: "Navid Mohammadzadeh",
+    },  
   ],
   
     HistoricalFigures:[{
