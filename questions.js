@@ -1428,6 +1428,24 @@ const questions = {
       options: ["Catalina", "Ryder", "DedSec members", "Big Smoke"]
     },
 
+    { 
+      image: "images/videoGame/Reyna_smaller.jpg",
+      correct: "Reyna",
+      options: ["Killjoy", "Viper", "Reyna", "Jett"]
+    },
+
+
+    { 
+      image: "images/videoGame/images (2).jpeg",
+      correct: "Raze",
+      options: ["Yoru", "Raze", "Reyna", "Neon"]
+    },
+    { 
+      image: "images/videoGame/images (3).jpeg",
+      correct: "Scarlet Commandar",
+      options: ["The Visitor", "Midas", "Scarlet Commandar", "Meowscles"]
+    },
+
     
   ]
     
