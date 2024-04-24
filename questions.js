@@ -1475,6 +1475,51 @@ const questions = {
       image: "images/videoGame/sackboy.jpg",
       correct: "Sackboy",
       options: ["Sackboy", "Kratos", "Nathan Drake", "Ratchet"]
+    },{
+      image: "images/videoGame/!!!!!LuMbAgO!!!!.jpeg.jpg",
+      correct: "Uncle",
+      options: ["Arthur", "Uncle", "Micah", "Bill "]
+    },
+    {
+      image: "images/videoGame/Register - Login Cropped.jpg",
+      correct: "Arthur Morgan",
+      options: ["uncle", "Arthur Morgan", "Dutch", "Bill "]
+    },
+    {
+      image: "images/videoGame/Register - Login Cropped.jpg",
+      correct: "Arthur Morgan",
+      options: ["John Marston", "Arthur Morgan", "Dutch", "Dutch van der Linde "]
+    },
+    {
+      image: "images/videoGame/Sadie Adler (1).jpeg",
+      correct: "Sadie Adler",
+      options: ["Molly O'Shea", "Karen Jones", "Sadie Adler", "Abigail Roberts "]
+    },
+    {
+      image: "images/videoGame/Cut here🔪.jpeg",
+      correct: "Trevor Philipsr",
+      options: ["Jimmy De Santa", "Trevor Philips", "Lamar Davis", "Franklin Clinton "]
+    },
+    {
+      image: "images/videoGame/xl7dtc7dtmh91.jpg",
+      correct: "Lester Crest",
+      options: ["Michael De Santa", "Simeon Yetarian", "Lamar Davis", "Lester Crest"]
+    },
+    {
+      image: "images/videoGame/vaas-far-cry-3-wallpaper-hd.jpg",
+      correct: "Vaas Montenegro",
+      options: ["Sam Becker", "Jason Brody", "Vaas Montenegro", "Buck Hughes"]
+    },
+
+    { 
+      image: "images/videoGame/thumb-1920-328301.jpg",
+      correct: "Aiden Pearce",
+      options: ["Marcus Holloway", "Jordi Chin", "DedSec members", "Aiden Pearce"]
+    },
+    { 
+      image: "images/videoGame/GTA_SanAndreas_Artwork_BigSmoke_2-7586-1600.jpg",
+      correct: "Big Smoke",
+      options: ["Catalina", "Ryder", "DedSec members", "Big Smoke"]
     },
 
     

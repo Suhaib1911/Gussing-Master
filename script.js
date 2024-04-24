@@ -39,7 +39,7 @@ let shuffleQuestions, currentQuestionIndex, shuffleNext;
 
 function startQuiz(category) {
     currentCategory = category;
-    currentQuestionIndex = 1;
+    currentQuestionIndex = 0;
     score = 0;
     shuffleQuestions = questions[category].sort(() => Math.random() - .5);
     timerStart = setInterval(timeCounter, 1000)
@@ -188,15 +188,30 @@ function result() {
 
     let message = "";
     if (score === 10) {
-        message = "So what? You want a standing ovation now?";
-    } else if (score >= 5 && score <= 9) {
-        message = "I wish I was lucky like you.";
-    } else if (score >= 2 && score <= 4) {
-        message = "Want a tip? Choose the correct answer.";
-    } else if (score >= 0 && score <= 1) {
-        message = "Tell your brain cells to work harder next time.";
+        message = "AYYY! A perfect score! That’s like the best!";
+    } else if (score == 9) {
+        message = "Absolutely Amazing and Brilliant!";
+    } else if (score == 8) {
+        message = " That’s absolutely awesome dude. You did well guessing!";
+    } 
+    else if (score == 7) {
+      message = "Now we’re talking. You did pretty darn good!";
+    } else if (score == 6) {
+      message = "You’re getting the hang of it! You can do better";
+    } else if (score == 5 ) {
+      message = "It’s actually not bad!";
+    } else if (score == 4 ) {
+      message = "Could be better, could be worse.";
+    } else if (score == 3 ) {
+      message = "You did good (I’m lying).";
+    }
+    else if (score == 2) {
+        message = " Meh, that’s like only two. Moving on!";
+    }
+    else if ( score == 1) {
+      message = "One or zero doesn’t make difference. Better Luck next time!";
     } else {
-        message = "Keep trying! Success is just around the corner.";
+        message = "You are totally hopeless :/";
     }
 
     const messageDisplay = document.getElementById("messageDisplay");
