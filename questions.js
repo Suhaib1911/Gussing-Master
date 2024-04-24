@@ -386,11 +386,6 @@ const questions = {
       options: ["Eminem","Central Cee","Bizzey","Zymba"]
     },
     // start here tommorow
-    {
-      image: "images/singer/adele.jpg",
-      correct: "Adele",
-      options: ["Adele", "Justin Bieber", "Rihanna", "Katy Perry"]
-  },
   {
       image: "images/singer/drake.jpg",
       correct: "Drake",
