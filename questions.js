@@ -835,6 +835,27 @@ const questions = {
       options: ["Navid Mohammadzadeh", "Shahab Hosseini", "Parsa Pirouzfar", "Amin Hayai"],
       correct: "Navid Mohammadzadeh",
     },  
+    {
+      image: "images/actors/haysn.jpg",
+      options: ["Walter White", "Jeesy", "Hank", "Gary Oldman"],
+      correct: "Walter White",
+    },  
+    {
+      image: "images/actors/home.jpg",
+      options: ["Karl Urban", "Antony Starr", "Jack Quaid", "Laz Alonso"],
+      correct: "Antony Starr",
+    },
+    {
+      image: "images/actors/al_pacino.jpg",
+      options: ["Robert De Niro", "Al Pacino", "Joe Pesci", "Leonardo DiCaprio"],
+      correct: "Al Pacino",
+    },
+    {
+      image: "images/actors/actors_collage.jpg",
+      options: ["Ragnor", "Dwayne Johnson", "Chris Hemsworth", "Leonardo DiCaprio"],
+      correct: "Leonardo DiCaprio",
+    },
+    
   ],
   
     HistoricalFigures:[{
@@ -1202,13 +1223,13 @@ const questions = {
     vedioGame:[{
       image: "images/videoGame/niko bellic.jpeg",
       options: ["CJ", "Arthur Morgan", "Niko Bellic", "Mario"],
-      correct: "Niko Bellic"
+      correct: "Niko Bellic",
     },
     
     {
       image: "images/videoGame/Ellie.jpeg",
       options: ["Riley", "Henry", "Tess", "Ellie Williams"],
-      correct: "Ellie Williams"
+      correct: "Ellie Williams",
     },
     {
       image:"images/videoGame/yuna.jpg",
