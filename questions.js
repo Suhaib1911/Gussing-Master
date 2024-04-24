@@ -934,25 +934,21 @@ const questions = {
   correct: "Catherine the Great",
   options: ["Elizabeth I", "Catherine the Great", "Queen Victoria", "Marie Antoinette"]
 },
-
 {
   image: "images/flags/napoleon.jpg",
   correct: "Napoleon Bonaparte",
   options: ["Genghis Khan", "Napoleon Bonaparte", "Attila the Hun", "Alexander the Great"]
 },
-
 {
   image: "images/flags/elizabeth.jpg",
   correct: "Queen Elizabeth I",
   options: ["Cleopatra", "Queen Elizabeth I", "Queen Victoria", "Mary, Queen of Scots"]
 },
-
 {
   image: "images/flags/genghis.jpg",
   correct: "Genghis Khan",
   options: ["Charlemagne", "Genghis Khan", "William the Conqueror", "Ivan the Terrible"]
 },
-
 {
   image: "images/flags/julio casar.jpg",
   correct: "Julius Caesar",
@@ -963,25 +959,21 @@ const questions = {
   correct: "Alexander the Great",
   options: ["Hannibal", "Alexander the Great", "Cyrus the Great", "Darius III"]
 },
-
 {
   image: "images/flags/queen_victoria.jpg",
   correct: "Queen Victoria",
   options: ["Catherine the Great", "Elizabeth II", "Queen Victoria", "Mary Tudor"]
 },
-
 {
   image: "images/flags/charlemagne.jpg",
   correct: "Charlemagne",
   options: ["William the Conqueror", "Charlemagne", "Frederick Barbarossa", "Henry VIII"]
 },
-
 {
   image: "images/flags/mansa_musa.jpg",
   correct: "Mansa Musa",
   options: ["Shaka Zulu", "Mansa Musa", "Askia the Great", "Haile Selassie"]
 },
-
 {
   image: "images/flags/suleiman.jpg",
   correct: "Suleiman the Magnificent",
@@ -992,13 +984,11 @@ const questions = {
   correct: "Ramesses II",
   options: ["Hatshepsut", "Ramesses II", "Akhenaten", "Thutmose III"]
 },
-
 {
   image: "images/flags/ashoka.jpg",
   correct: "Ashoka the Great",
   options: ["Chandragupta Maurya", "Ashoka the Great", "Akbar the Great", "Babur"]
 },
-
 {
   image: "images/flags/cleopatra.jpg",
   correct: "Cleopatra VII",
@@ -1009,10 +999,6 @@ const questions = {
   correct: "Akbar the Great",
   options: ["Babur", "Akbar the Great", "Shah Jahan", "Aurangzeb"]
 },
-
-
-
-
 {
   image: "images/flags/haile_selassie.jpg",
   correct: "Haile Selassie",
