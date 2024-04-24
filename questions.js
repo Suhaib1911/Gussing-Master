@@ -385,7 +385,7 @@ const questions = {
       correct:"Central Cee",
       options: ["Eminem","Central Cee","Bizzey","Zymba"]
     },
-    // start here tommorow
+    // start here tommorow now
   {
       image: "images/singer/drake.jpg",
       correct: "Drake",
