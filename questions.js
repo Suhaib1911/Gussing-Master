@@ -951,6 +951,126 @@ const questions = {
     correct:"Peter The Great",
     options: ["Alexxander The Great","Peter The Great","Napelion","Julius Caesar"]
   },
+  //here now :)
+   {
+    image: "images/flags/kipling.jpg",
+    correct: "Rudyard Kipling",
+    options: ["Rudyard Kipling", "Ernest Hemingway", "Mark Twain", "Charles Dickens"]
+},
+{
+  image: "images/flags/catherine.jpg",
+  correct: "Catherine the Great",
+  options: ["Elizabeth I", "Catherine the Great", "Queen Victoria", "Marie Antoinette"]
+},
+
+{
+  image: "images/flags/napoleon.jpg",
+  correct: "Napoleon Bonaparte",
+  options: ["Genghis Khan", "Napoleon Bonaparte", "Attila the Hun", "Alexander the Great"]
+},
+
+{
+  image: "images/flags/elizabeth.jpg",
+  correct: "Queen Elizabeth I",
+  options: ["Cleopatra", "Queen Elizabeth I", "Queen Victoria", "Mary, Queen of Scots"]
+},
+
+{
+  image: "images/flags/genghis.jpg",
+  correct: "Genghis Khan",
+  options: ["Charlemagne", "Genghis Khan", "William the Conqueror", "Ivan the Terrible"]
+},
+
+{
+  image: "images/flags/julio casar.jpg",
+  correct: "Julius Caesar",
+  options: ["Augustus", "Julius Caesar", "Marcus Aurelius", "Constantine the Great"]
+},
+{
+  image: "images/flags/alexander1.jpg",
+  correct: "Alexander the Great",
+  options: ["Hannibal", "Alexander the Great", "Cyrus the Great", "Darius III"]
+},
+
+{
+  image: "images/flags/queen_victoria.jpg",
+  correct: "Queen Victoria",
+  options: ["Catherine the Great", "Elizabeth II", "Queen Victoria", "Mary Tudor"]
+},
+
+{
+  image: "images/flags/charlemagne.jpg",
+  correct: "Charlemagne",
+  options: ["William the Conqueror", "Charlemagne", "Frederick Barbarossa", "Henry VIII"]
+},
+
+{
+  image: "images/flags/mansa_musa.jpg",
+  correct: "Mansa Musa",
+  options: ["Shaka Zulu", "Mansa Musa", "Askia the Great", "Haile Selassie"]
+},
+
+{
+  image: "images/flags/suleiman.jpg",
+  correct: "Suleiman the Magnificent",
+  options: ["Akbar the Great", "Suleiman the Magnificent", "Selim I", "Mehmed II"]
+},
+{
+  image: "images/flags/ramesses.jpg",
+  correct: "Ramesses II",
+  options: ["Hatshepsut", "Ramesses II", "Akhenaten", "Thutmose III"]
+},
+
+{
+  image: "images/flags/ashoka.jpg",
+  correct: "Ashoka the Great",
+  options: ["Chandragupta Maurya", "Ashoka the Great", "Akbar the Great", "Babur"]
+},
+
+{
+  image: "images/flags/cleopatra.jpg",
+  correct: "Cleopatra VII",
+  options: ["Nefertiti", "Cleopatra VII", "Hatshepsut", "Cleopatra Selene II"]
+},
+{
+  image: "images/flags/akbar.jpg",
+  correct: "Akbar the Great",
+  options: ["Babur", "Akbar the Great", "Shah Jahan", "Aurangzeb"]
+},
+
+
+
+
+{
+  image: "images/flags/haile_selassie.jpg",
+  correct: "Haile Selassie",
+  options: ["Menelik II", "Haile Selassie", "Tewodros II", "Yohannes IV"]
+},
+{
+  image: "images/flags/bismarck.jpg",
+  correct: "Otto von Bismarck",
+  options: ["Kaiser Wilhelm I", "Otto von Bismarck", "Frederick III", "Kaiser Wilhelm II"]
+},
+{
+  image: "images/flags/james_stewart_lockhart.jpg",
+  correct: "James Stewart Lockhart",
+  options: ["Henry Morton Stanley", "David Livingstone", "James Stewart Lockhart", "Mungo Park"]
+},
+{
+  image: "images/flags/masahiro_hara.jpg",
+  correct: "Masahiro Hara",
+  options: ["Hiroshi Mikitani", "Masayoshi Son", "Masahiro Hara", "Tadashi Yanai"]
+},
+{
+  image: "images/flags/william_jones.jpg",
+  correct: "William Jones",
+  options: ["James Cook", "William Jones", "Francis Drake", "John Smith"]
+},
+{
+  image: "images/flags/douglas_engelbart.jpg",
+  correct: "Douglas Engelbart",
+  options: ["Alan Turing", "Douglas Engelbart", "Tim Berners-Lee", "Vint Cerf"]
+},
 
   
   ],
@@ -1208,6 +1328,203 @@ const questions = {
       image:"images/videoGame/steve.jpg",
       correct:"Steve",
       options: ["Alex","Blaze","Steve","Herobrine"]
+    },
+    // start here :(
+    {
+      image: "images/videoGame/Ezio Auditore.jpg",
+      correct: "Ezio Auditore",
+      options: ["Ezio Auditore", "Altair Ibn-La'Ahad", "Connor Kenway", "Edward Kenway"]
+    },
+    {
+      image: "images/videoGame/samus.jpg",
+      correct: "Samus Aran",
+      options: ["Samus Aran", "Master Chief", "Commander Shepard", "Doomguy"]
+    },
+    {
+      image: "images/videoGame/bigBoss.jpg",
+      correct: "Big Boss",
+      options: ["Big Boss", "Solid Snake", "Raiden", "Revolver Ocelot"]
+    },
+    {
+      image: "images/videoGame/agent47.jpg",
+      correct: "Agent 47",
+      options: ["Agent 47", "Sam Fisher", "Ezio Auditore", "Altair Ibn-La'Ahad"]
+    },
+    {
+      image: "images/videoGame/squall.jpg",
+      correct: "Squall Leonhart",
+      options: ["Squall Leonhart", "Cloud Strife", "Tidus", "Zidane Tribal"]
+    },
+    /// start here suhaiba qundar 
+    {
+      image: "images/videoGame/faith.jpg",
+      correct: "Faith Connors",
+      options: ["Faith Connors", "Aloy", "Lara Croft", "Chell"]
+    },
+    {
+      image: "images/videoGame/nathanDrake.jpg",
+      correct: "Nathan Drake",
+      options: ["Nathan Drake", "Lara Croft", "Sam Fisher", "Joel"]
+    },
+    {
+      image: "images/videoGame/tyrael.jpg",
+      correct: "Tyrael",
+      options: ["Tyrael", "Diablo", "Mephisto", "Baal"]
+    },
+    {
+      image: "images/videoGame/cortana.jpg",
+      correct: "Cortana",
+      options: ["Cortana", "Master Chief", "Arbiter", "Sergeant Johnson"]
+    },
+    {
+      image: "images/videoGame/edwardKenway.jpg",
+      correct: "Edward Kenway",
+      options: ["Edward Kenway", "Ezio Auditore", "Altair Ibn-La'Ahad", "Connor Kenway"]
+    },
+    {
+      image: "images/videoGame/dante.jpg",
+      correct: "Dante",
+      options: ["Dante", "Vergil", "Nero", "Lady"]
+    },
+    {
+      image: "images/videoGame/vaultBoy.jpg",
+      correct: "Vault Boy",
+      options: ["Vault Boy", "Sole Survivor", "Courier", "Liberty Prime"]
+    },
+    {
+      image: "images/videoGame/kratos3.jpg",
+      correct: "Kratos",
+      options: ["Kratos", "Atreus", "Zeus", "Ares"]
+    },
+    {
+      image: "images/videoGame/marcusFenix.jpg",
+      correct: "Marcus Fenix",
+      options: ["Marcus Fenix", "Dom Santiago", "Augustus Cole", "Damon Baird"]
+    },
+    {
+      image: "images/videoGame/leeEverett.jpg",
+      correct: "Lee Everett",
+      options: ["Lee Everett", "Clementine", "Kenny", "Carley"]
+    },
+    {
+      image: "images/videoGame/jak.jpg",
+      correct: "Jak",
+      options: ["Jak", "Daxter", "Ratchet", "Clank"]
+    },
+    {
+      image: "images/videoGame/leonS.jpg",
+      correct: "Leon S. Kennedy",
+      options: ["Leon S. Kennedy", "Chris Redfield", "Jill Valentine", "Claire Redfield"]
+    },
+    {
+      image: "images/videoGame/jillValentine.jpg",
+      correct: "Jill Valentine",
+      options: ["Jill Valentine", "Chris Redfield", "Leon S. Kennedy", "Claire Redfield"]
+    },
+    {
+      image: "images/videoGame/tracer.jpg",
+      correct: "Tracer",
+      options: ["Tracer", "Winston", "Reaper", "Mercy"]
+    },
+    {
+      image: "images/videoGame/cloud.jpg",
+      correct: "Cloud Strife",
+      options: ["Cloud Strife", "Sephiroth", "Tifa Lockhart", "Barret Wallace"]
+    },
+    {
+      image: "images/videoGame/megaman.jpg",
+      correct: "Mega Man",
+      options: ["Mega Man", "Proto Man", "Bass", "Zero"]
+    },
+    {
+      image: "images/videoGame/mario.jpg",
+      correct: "Mario",
+      options: ["Mario", "Luigi", "Yoshi", "Wario"]
+    },
+    {
+      image: "images/videoGame/donkeyKong.jpg",
+      correct: "Donkey Kong",
+      options: ["Donkey Kong", "Diddy Kong", "King K. Rool", "Banjo-Kazooie"]
+    },
+    {
+      image: "images/videoGame/banjoKazooie.jpg",
+      correct: "Banjo-Kazooie",
+      options: ["Banjo-Kazooie", "Conker", "Yooka-Laylee", "Diddy Kong"]
+    },
+    {
+      image: "images/videoGame/toad.jpg",
+      correct: "Toad",
+      options: ["Toad", "Toadette", "Toadsworth", "Captain Toad"]
+    },
+    {
+      image: "images/videoGame/vivi.jpg",
+      correct: "Vivi Ornitier",
+      options: ["Vivi Ornitier", "Zidane Tribal", "Garnet Til Alexandros XVII", "Steiner"]
+    },
+    {
+      image: "images/videoGame/garrus.jpg",
+      correct: "Garrus Vakarian",
+      options: ["Garrus Vakarian", "Tali'Zorah", "Urdnot Wrex", "Liara T'Soni"]
+    },
+    {
+      image: "images/videoGame/solaire.jpg",
+      correct: "Solaire of Astora",
+      options: ["Solaire of Astora", "Artorias the Abysswalker", "Gwyn, Lord of Cinder", "Knight Lautrec"]
+    },
+    {
+      image: "images/videoGame/taliZorah.jpg",
+      correct: "Tali'Zorah",
+      options: ["Tali'Zorah", "Garrus Vakarian", "Urdnot Wrex", "Liara T'Soni"]
+    },
+    {
+      image: "images/videoGame/peppy.jpg",
+      correct: "Peppy Hare",
+      options: ["Peppy Hare", "Falco Lombardi", "Slippy Toad", "General Pepper"]
+    },
+    {
+      image: "images/videoGame/chrono.jpg",
+      correct: "Crono",
+      options: ["Crono", "Marle", "Lucca", "Frog"]
+    },
+    {
+      image: "images/videoGame/banjoKazooie.jpg",
+      correct: "Banjo-Kazooie",
+      options: ["Banjo-Kazooie", "Mumbo Jumbo", "Gruntilda", "Bottles"]
+    },
+    {
+      image: "images/videoGame/maxCaulfield.jpg",
+      correct: "Max Caulfield",
+      options: ["Max Caulfield", "Chloe Price", "Nathan Prescott", "Victoria Chase"]
+    },
+    {
+      image: "images/videoGame/tracer.jpg",
+      correct: "Tracer",
+      options: ["Tracer", "Widowmaker", "Reaper", "Soldier: 76"]
+    },
+    {
+      image: "images/videoGame/chell.jpg",
+      correct: "Chell",
+      options: ["Chell", "GLaDOS", "Wheatley", "Atlas"]
+    },
+    {
+      image: "images/videoGame/rayman.jpg",
+      correct: "Rayman",
+      options: ["Rayman", "Globox", "Barbara", "Rabbid Peach"]
+    },
+    {
+      image: "images/videoGame/amaterasu.jpg",
+      correct: "Amaterasu",
+      options: ["Amaterasu", "Issun", "Waka", "Oki"]
+    },
+    {
+      image: "images/videoGame/slyCooper.jpg",
+      correct: "Sly Cooper",
+      options: ["Sly Cooper", "Bentley", "Murray", "Carmelita Fox"]
+    },
+    {
+      image: "images/videoGame/sackboy.jpg",
+      correct: "Sackboy",
+      options: ["Sackboy", "Kratos", "Nathan Drake", "Ratchet"]
     },
 
     
