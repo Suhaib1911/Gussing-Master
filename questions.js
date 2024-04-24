@@ -208,7 +208,7 @@ const questions = {
                                 },
                                 {
                                   image: "images/football/atina.jpg",
-                                  options: ["Keer", "Atina", "Osimen", "Zilienski"],
+                                  options: ["Keer", "Atina", "Lisha", "Marta"],
                                   correct: "Atina",
                                 },
                                 {
@@ -252,11 +252,7 @@ const questions = {
                                   options: ["Balde", "Fort", "Camavinga", "Kudus"],
                                   correct: "Fort",
                                 },
-                                {
-                                  image: "images/football/kudus.jpg",
-                                  options: ["Cancelo", "Alonso", "Camavinga", "Mohammed Kudus"],
-                                  correct: "Mohammed Kudus",
-                                },
+                               
                                 {
                                   image: "images/football/isak.jpg",
                                   options: ["Alexander Isak", "Jesus", "Balotelli", "Chiesa"],
@@ -282,34 +278,7 @@ const questions = {
                                   options: ["Callagher", "Enzo", "Mudryk", "Rice"],
                                   correct: "Mudryk",
                                 },
-                                
-                                
-                                
-                                
-                                
-                                
-                                
-                                
-                                
-                                
-                                
-                                
-                                
-                                
-                                
-                                
-                                
-                                
-
-                                
-                                
-                                
-                                
-                                
-
-         
-                                
-                              ],
+                            ],
   
   
     singer: [{
@@ -449,8 +418,8 @@ const questions = {
 },
 {
   image: "images/singer/emin.jpg",
-  correct: "Emin",
-  options: ["Emin", "LOBODA", "Maks Barskih", "Nyusha"]
+  correct: "Eminm",
+  options: ["Eminm", "LOBODA", "Maks Barskih", "Nyusha"]
 },
 {
   image: "images/singer/nyusha.jpg",
@@ -479,7 +448,7 @@ const questions = {
 },
 {
   image: "images/singer/hesen.jpg",
-  correct: "Hesen Sherif",
+  correct: "Hesen Şerîf",
   options: ["Xelîl Xemgin", "Şivan Perwer", "Hesen Şerîf", "Cahit Berkay"]
 },
 {
@@ -487,11 +456,7 @@ const questions = {
   correct: "Googoosh",
   options: ["Googoosh", "Ebi", "Hayedeh", "Moein"]
 },
-{
-  image: "images/singer/ebi.jpg",
-  correct: "Ebi",
-  options: ["Shadmehr Aghili", "Andy", "Ebi", "Leila Forouhar"]
-},
+
 {
   image: "images/singer/hayedeh.jpg",
   correct: "Hayedeh",
@@ -501,11 +466,6 @@ const questions = {
   image: "images/singer/mohsenyeganeh.jpg",
   correct: "Mohsen Yeganeh",
   options: ["Mohsen Yeganeh", "Hooman", "Arash", "Shadmehr Aghili"]
-},
-{
-  image: "images/singer/havalibrahim.jpg",
-  correct: "Haval Ibrahim",
-  options: ["Haval Ibrahim", "Shahram Nazeri", "Zeynep Bastık", "Hozan Diyar"]
 },
 {
   image: "images/singer/rojin.jpg",
@@ -562,11 +522,7 @@ const questions = {
   correct: "Ligabue",
   options: ["Ligabue", "Vasco Rossi", "Jovanotti", "Negramaro"]
 },
-{
-  image: "images/singer/sodastereo.jpg",
-  correct: "Soda Stereo",
-  options: ["Soda Stereo", "Gustavo Cerati", "Charly García", "Andrés Calamaro"]
-},
+
 {
   image: "images/singer/abelpintos.jpg",
   correct: "Abel Pintos",
