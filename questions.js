@@ -1,10 +1,6 @@
 const questions = {
     football: [
-      {
-        image: "images/football/Lionel Messi.jpg",
-        correct: "Lionel Messi",
-        options: ["Lionel Messi", "Ronaldo", "Ronaldinho", "David Silva"],
-      },
+     
       {
         image: "images/football/sergio ramos.jpeg",
         options: ["Franz Beckenbauer", "Sergio Ramos", "Neymar Jr", "David Silva"],
@@ -292,7 +288,7 @@ const questions = {
     options: ["Ely Whitney","Charles Babbage","Frederick Jones","Alexander Graham Bell"]
   },
   {
-    image:"images/flags/carlbenz.jpg",
+    image:"images/flags/carlbenz.jpeg",
     correct:"Carl Benz",
     options: ["Carl Benz","Rudolf Diesel","John Lambert ","Ettora Bugatti"]
   },

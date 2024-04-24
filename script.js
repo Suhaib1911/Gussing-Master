@@ -58,7 +58,7 @@ function nextQuestion() {
   shuffleNext=shuffleQuestions;
   timerStart=setInterval(timeCounter,1000)
 
-  if (currentQuestionIndex === 2) {
+  if (currentQuestionIndex ===9) {
     clearInterval(timerStart);
     console.log("Category before redirection:", currentCategory);
     window.location.href = "result.html?score=" + score + "&category=" + currentCategory;
@@ -212,7 +212,7 @@ function result() {
   } else if (score >= 2 && score <= 4) {
     message = "Want a tip? Choose the correct answer.";
   } else if (score >= 0 && score <= 1) {
-    message = "Tell your brain cells to work harder next time.";
+    message = "Tell your brain cell to work harder next time.";
   } else {
     message = "Keep trying! Success is just around the corner.";
   }
