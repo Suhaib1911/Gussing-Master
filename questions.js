@@ -1306,83 +1306,57 @@ const questions = {
       options: ["Squall Leonhart", "Cloud Strife", "Tidus", "Zidane Tribal"]
     },
     /// start here suhaiba qundar 
+   
     {
-      image: "images/videoGame/faith.jpg",
-      correct: "Faith Connors",
-      options: ["Faith Connors", "Aloy", "Lara Croft", "Chell"]
-    },
-    {
-      image: "images/videoGame/nathanDrake.jpg",
+      image: "images/videoGame/77c4e24c-710c-4c50-8f90-1327cc71fd1d_1280x720.jpg",
       correct: "Nathan Drake",
       options: ["Nathan Drake", "Lara Croft", "Sam Fisher", "Joel"]
     },
     {
-      image: "images/videoGame/tyrael.jpg",
-      correct: "Tyrael",
-      options: ["Tyrael", "Diablo", "Mephisto", "Baal"]
-    },
-    {
-      image: "images/videoGame/cortana.jpg",
+      image: "images/videoGame/4266290-halo_202_still002_rt.jpg",
       correct: "Cortana",
       options: ["Cortana", "Master Chief", "Arbiter", "Sergeant Johnson"]
     },
     {
-      image: "images/videoGame/edwardKenway.jpg",
+      image: "images/videoGame/full-build-friday-edward-kenway-v0-y5umracvlddc1.jpg",
       correct: "Edward Kenway",
       options: ["Edward Kenway", "Ezio Auditore", "Altair Ibn-La'Ahad", "Connor Kenway"]
     },
+  
     {
-      image: "images/videoGame/dante.jpg",
-      correct: "Dante",
-      options: ["Dante", "Vergil", "Nero", "Lady"]
-    },
-    {
-      image: "images/videoGame/vaultBoy.jpg",
+      image: "images/videoGame/vault_boy.0.jpg",
       correct: "Vault Boy",
       options: ["Vault Boy", "Sole Survivor", "Courier", "Liberty Prime"]
     },
     {
-      image: "images/videoGame/kratos3.jpg",
+      image: "images/videoGame/god-of-war-2018-2000-408387a68b78478aaa52d04b8a99c0a0.jpg",
       correct: "Kratos",
       options: ["Kratos", "Atreus", "Zeus", "Ares"]
     },
     {
-      image: "images/videoGame/marcusFenix.jpg",
+      image: "images/videoGame/marcusbautista-600x480.jpg",
       correct: "Marcus Fenix",
       options: ["Marcus Fenix", "Dom Santiago", "Augustus Cole", "Damon Baird"]
     },
+  
     {
-      image: "images/videoGame/leeEverett.jpg",
-      correct: "Lee Everett",
-      options: ["Lee Everett", "Clementine", "Kenny", "Carley"]
-    },
-    {
-      image: "images/videoGame/jak.jpg",
-      correct: "Jak",
-      options: ["Jak", "Daxter", "Ratchet", "Clank"]
-    },
-    {
-      image: "images/videoGame/leonS.jpg",
+      image: "images/videoGame/FpFkUcbXsAAF74i.jpeg",
       correct: "Leon S. Kennedy",
       options: ["Leon S. Kennedy", "Chris Redfield", "Jill Valentine", "Claire Redfield"]
     },
     {
-      image: "images/videoGame/jillValentine.jpg",
+      image: "images/videoGame/thumb-1920-1329062.png",
       correct: "Jill Valentine",
       options: ["Jill Valentine", "Chris Redfield", "Leon S. Kennedy", "Claire Redfield"]
     },
     {
-      image: "images/videoGame/tracer.jpg",
+      image: "images/videoGame/images.jpeg",
       correct: "Tracer",
       options: ["Tracer", "Winston", "Reaper", "Mercy"]
     },
+   
     {
-      image: "images/videoGame/cloud.jpg",
-      correct: "Cloud Strife",
-      options: ["Cloud Strife", "Sephiroth", "Tifa Lockhart", "Barret Wallace"]
-    },
-    {
-      image: "images/videoGame/megaman.jpg",
+      image: "images/videoGame/8d18445e22c04e52b92a437380f552cf.jpg",
       correct: "Mega Man",
       options: ["Mega Man", "Proto Man", "Bass", "Zero"]
     },
@@ -1391,92 +1365,21 @@ const questions = {
       correct: "Mario",
       options: ["Mario", "Luigi", "Yoshi", "Wario"]
     },
+
+  
     {
-      image: "images/videoGame/donkeyKong.jpg",
-      correct: "Donkey Kong",
-      options: ["Donkey Kong", "Diddy Kong", "King K. Rool", "Banjo-Kazooie"]
-    },
-    {
-      image: "images/videoGame/banjoKazooie.jpg",
-      correct: "Banjo-Kazooie",
-      options: ["Banjo-Kazooie", "Conker", "Yooka-Laylee", "Diddy Kong"]
-    },
-    {
-      image: "images/videoGame/toad.jpg",
-      correct: "Toad",
-      options: ["Toad", "Toadette", "Toadsworth", "Captain Toad"]
-    },
-    {
-      image: "images/videoGame/vivi.jpg",
-      correct: "Vivi Ornitier",
-      options: ["Vivi Ornitier", "Zidane Tribal", "Garnet Til Alexandros XVII", "Steiner"]
-    },
-    {
-      image: "images/videoGame/garrus.jpg",
-      correct: "Garrus Vakarian",
-      options: ["Garrus Vakarian", "Tali'Zorah", "Urdnot Wrex", "Liara T'Soni"]
-    },
-    {
-      image: "images/videoGame/solaire.jpg",
-      correct: "Solaire of Astora",
-      options: ["Solaire of Astora", "Artorias the Abysswalker", "Gwyn, Lord of Cinder", "Knight Lautrec"]
-    },
-    {
-      image: "images/videoGame/taliZorah.jpg",
-      correct: "Tali'Zorah",
-      options: ["Tali'Zorah", "Garrus Vakarian", "Urdnot Wrex", "Liara T'Soni"]
-    },
-    {
-      image: "images/videoGame/peppy.jpg",
-      correct: "Peppy Hare",
-      options: ["Peppy Hare", "Falco Lombardi", "Slippy Toad", "General Pepper"]
-    },
-    {
-      image: "images/videoGame/chrono.jpg",
-      correct: "Crono",
-      options: ["Crono", "Marle", "Lucca", "Frog"]
-    },
-    {
-      image: "images/videoGame/banjoKazooie.jpg",
-      correct: "Banjo-Kazooie",
-      options: ["Banjo-Kazooie", "Mumbo Jumbo", "Gruntilda", "Bottles"]
-    },
-    {
-      image: "images/videoGame/maxCaulfield.jpg",
-      correct: "Max Caulfield",
-      options: ["Max Caulfield", "Chloe Price", "Nathan Prescott", "Victoria Chase"]
-    },
-    {
-      image: "images/videoGame/tracer.jpg",
-      correct: "Tracer",
-      options: ["Tracer", "Widowmaker", "Reaper", "Soldier: 76"]
-    },
-    {
-      image: "images/videoGame/chell.jpg",
-      correct: "Chell",
-      options: ["Chell", "GLaDOS", "Wheatley", "Atlas"]
-    },
-    {
-      image: "images/videoGame/rayman.jpg",
+      image: "images/videoGame/rayman-returns-in-mario-rabbids-sparks-of-hope-on-august-30-cover64c93f2da9a01.jpg",
       correct: "Rayman",
       options: ["Rayman", "Globox", "Barbara", "Rabbid Peach"]
     },
+    
+   
     {
-      image: "images/videoGame/amaterasu.jpg",
-      correct: "Amaterasu",
-      options: ["Amaterasu", "Issun", "Waka", "Oki"]
-    },
-    {
-      image: "images/videoGame/slyCooper.jpg",
-      correct: "Sly Cooper",
-      options: ["Sly Cooper", "Bentley", "Murray", "Carmelita Fox"]
-    },
-    {
-      image: "images/videoGame/sackboy.jpg",
+      image: "images/videoGame/images (1).jpeg",
       correct: "Sackboy",
       options: ["Sackboy", "Kratos", "Nathan Drake", "Ratchet"]
     },{
-      image: "images/videoGame/!!!!!LuMbAgO!!!!.jpeg.jpg",
+      image: "images/videoGame/!!!!!LuMbAgO!!!!.jpeg",
       correct: "Uncle",
       options: ["Arthur", "Uncle", "Micah", "Bill "]
     },

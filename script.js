@@ -187,7 +187,7 @@ function result() {
     });
 
     let message = "";
-    if (score === 10) {
+    if (score ==10) {
         message = "AYYY! A perfect score! That’s like the best!";
     } else if (score == 9) {
         message = "Absolutely Amazing and Brilliant!";
