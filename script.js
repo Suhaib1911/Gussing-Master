@@ -54,12 +54,8 @@ function nextQuestion() {
   shuffleNext=shuffleQuestions;
   timerStart=setInterval(timeCounter,1000)
 
-<<<<<<< HEAD
   if (currentQuestionIndex ==10) {
-=======
-  if (currentQuestionIndex === 10) {
->>>>>>> 29739d4e5b8a17898ac3b87e9023f19ebe1400e6
-    clearInterval(timerStart);
+        clearInterval(timerStart);
     window.location.href = "result.html?score=" + score + "&category=" + currentCategory;
   } else {
     showQuestion(shuffleNext[currentQuestionIndex]);
