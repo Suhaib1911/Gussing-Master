@@ -861,17 +861,17 @@ const questions = {
     HistoricalFigures:[{
       image:"images/flags/albert.jpg",
       options: ["Albert Enistein", "Charles Decins", "Marlie Curie", "Isac Naston"],
-      correct: "Albert Enistein"
+      correct: "Albert Enistein",
     },
   {
     image:" images/flags/marie cure.jpg",
     options: ["Ncola Tesla", "Marlie Curie", "Cleopatre", "Fisagors"],
-    correct: "Marlie Curie"
+    correct: "Marlie Curie",
   },
   {
     image:" images/flags/tesla.jpg",
     options: ["Nicola Tesla", "Marlie Curie", "charles decnis", "Fisagors"],
-    correct: "Nicola Tesla"
+    correct: "Nicola Tesla",
   },
   {
     image:"images/flags/barzani.jpg",
@@ -1036,37 +1036,37 @@ const questions = {
     anime:[{
       image: "images/anime/itadori.jpeg",
       options: ["Yuji Itadori", "Saitama", "Mikasa Ackerman", "Light Yagami"],
-      correct: "Yuji Itadori"
+      correct: "Yuji Itadori",
     },
     {
       image: "images/anime/𝙈𝙤𝙣𝙠𝙚𝙮 𝘿_ 𝙇𝙪𝙛𝙛𝙮.jpeg",
       options: ["Ichigo Kurosaki", "Monkey D. Luffy", "Kenshin Himura", "Eren Yeager"],
-      correct: "Monkey D. Luffy"
+      correct: "Monkey D. Luffy",
     },
     {
       image: "images/anime/Karma Akabane.jpeg",
       options: ["Otosaka Yuu", "Saitama", "Eren Yeager", "Karma Akabane"],
-      correct: "Karma Akabane"
+      correct: "Karma Akabane",
     },
     {
       image: "images/anime/Angelo Lagusa.jpg",
       options: ["Ichigo Kurosaki", "Nero Vanetti", "Angelo Lagusa", "Rin Okumura"],
-      correct: "Angelo Lagusa"
+      correct: "Angelo Lagusa",
     },
     {
       image: "images/anime/Akame.jpg",
       options: ["Nagisa Shiota", "Akame", "Kaede Kayano", "Atsushi Nakajima"],
-      correct: "Akame"
+      correct: "Akame",
     },
     {
       image: "images/anime/Osamu Dazai.jpg",
       options: ["Shouta Aizawa", "Amaimon", "Lubbock", "Osamu Dazai"],
-      correct: "Osamu Dazai"
+      correct: "Osamu Dazai",
     },
     {
       image: "images/anime/Tsubasa Oozora.jpg",
       options: ["Tsubasa Oozora", "Taro Misaki", "Kojiro Hyuga", "Big Mom"],
-      correct: "Tsubasa Oozora"
+      correct: "Tsubasa Oozora",
     },
     {
       image: "images/anime/Joseph Joestar.jpg",
@@ -1220,17 +1220,17 @@ const questions = {
     {
       image:"images/videoGame/yuna.jpg",
       correct:"Yuna",
-      options: ["Celes Chere","Yuna","Chan Li","Tyro"]
+      options: ["Celes Chere","Yuna","Chan Li","Tyro"],
     },
     {
       image:"images/videoGame/chloe.jpg",
       correct:"Chloe Price",
-      options: ["Ana Louv","Maxine Caulfi","Rachel Amber","Chloe Price"]
+      options: ["Ana Louv","Maxine Caulfi","Rachel Amber","Chloe Price"],
     },
     {
       image:"images/videoGame/chun li.jpg",
       correct:"Chun Li",
-      options: ["Chun Li","Menat","Zeku","Karin Li"]
+      options: ["Chun Li","Menat","Zeku","Karin Li"],
     },
     {
       image:"images/videoGame/argon.jpg",
@@ -1357,7 +1357,7 @@ const questions = {
       options: ["Jill Valentine", "Chris Redfield", "Leon S. Kennedy", "Claire Redfield"]
     },
     {
-      image: "images/videoGame/images.jpeg",
+      image: "images/videoGame/Tracer01 by Misusart on DeviantArt.jpg",
       correct: "Tracer",
       options: ["Tracer", "Winston", "Reaper", "Mercy"]
     },
@@ -1382,7 +1382,7 @@ const questions = {
     
    
     {
-      image: "images/videoGame/images (1).jpeg",
+      image: "images/videoGame/R.jpg",
       correct: "Sackboy",
       options: ["Sackboy", "Kratos", "Nathan Drake", "Ratchet"]
     },{
@@ -1404,7 +1404,7 @@ const questions = {
     {
       image: "images/videoGame/Cut here🔪.jpeg",
       correct: "Trevor Philipsr",
-      options: ["Jimmy De Santa", "Trevor Philips", "Lamar Davis", "Franklin Clinton "]
+      options: ["Jimmy De Santa", "Trevor Philipsr", "Lamar Davis", "Franklin Clinton "]
     },
     {
       image: "images/videoGame/xl7dtc7dtmh91.jpg",
@@ -1441,7 +1441,7 @@ const questions = {
       options: ["Yoru", "Raze", "Reyna", "Neon"]
     },
     { 
-      image: "images/videoGame/images (3).jpeg",
+      image: "images/videoGame/scarlet.jpg",
       correct: "Scarlet Commandar",
       options: ["The Visitor", "Midas", "Scarlet Commandar", "Meowscles"]
     },
